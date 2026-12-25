@@ -1,0 +1,2740 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ACTG 175 HIV 臨床試驗資料的進階統計學期末研究報告"><title>ACTG 175 HIV 臨床試驗資料分析｜進階統計學期末報告（正式繳交版）</title>
+<style>
+:root{--ink:#203236;--muted:#56676b;--teal:#12665f;--line:#dce6e3;--paper:#fff;--bg:#f3f6f5;--soft:#eaf3ef}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;color:var(--ink);background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif;font-size:16px;line-height:1.75}a{color:var(--teal);text-underline-offset:3px}button{font:inherit;cursor:pointer}.top{background:#173b3b;color:#fff}.top-inner{max-width:1130px;margin:auto;padding:24px 28px 44px}.topbar{display:flex;justify-content:space-between;align-items:center;padding-bottom:38px;gap:16px;font-size:14px}.topbar a{color:#d6ede7}.topbar button{background:transparent;border:1px solid #779a95;color:white;border-radius:6px;padding:5px 12px}.course{font-size:14px;color:#b8d8cf;letter-spacing:.13em;margin:0 0 12px}.top h1{max-width:840px;font-family:Georgia,"Noto Serif TC","Microsoft JhengHei",serif;font-size:clamp(30px,4.4vw,49px);line-height:1.35;margin:0 0 16px;font-weight:650}.subtitle{max-width:770px;color:#dcebe7;margin:0}.layout{max-width:1130px;margin:auto;display:grid;grid-template-columns:190px minmax(0,1fr);gap:32px;padding:32px 28px 64px}.side{position:sticky;top:24px;align-self:start;font-size:14px}.side strong{display:block;margin-bottom:10px}.side a{display:block;text-decoration:none;color:#455956;border-left:2px solid var(--line);padding:8px 10px}.side a:hover,.side a:focus{color:var(--teal);border-color:var(--teal);background:var(--soft)}main{min-width:0}.section{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:30px;margin:0 0 22px;scroll-margin-top:12px}h2{font-size:25px;line-height:1.4;margin:0 0 16px;color:#193d3a}h3{font-size:18px;margin:24px 0 8px;line-height:1.5}p{margin:8px 0 14px}ul{padding-left:23px;margin:8px 0 14px}li+li{margin-top:5px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.metric{background:var(--soft);padding:13px;border-radius:7px}.metric b{display:block;font-size:25px;color:var(--teal);line-height:1.4;font-variant-numeric:tabular-nums}.metric span{font-size:13px;color:var(--muted)}.note{background:#edf5f1;border-left:3px solid var(--teal);padding:12px 16px;margin:16px 0}.note p{margin:0}.small,figcaption,.source{color:var(--muted);font-size:13px}.source{margin:8px 0 0}.tablewrap{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}caption{font-weight:650;text-align:left;margin:0 0 8px;color:var(--ink)}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}thead th{background:#edf3f1;font-weight:650}tbody tr:last-child td{border-bottom:1px solid #acc2ba}.figs{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure{margin:16px 0 12px;min-width:0}figure img{width:100%;height:auto;display:block;border:1px solid #e4e9e7;border-radius:6px;background:#fff}figcaption{margin-top:7px}details{border:1px solid var(--line);padding:11px 14px;border-radius:6px;margin:12px 0}summary{cursor:pointer;color:var(--teal);font-weight:600}details p{margin:9px 0 3px}.method{color:var(--muted);font-size:14px}.method b{color:var(--ink)}.end{border-top:1px solid var(--line);padding-top:14px;margin-top:22px;font-size:13px;color:var(--muted)}.links{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}.link-button{padding:7px 13px;border:1px solid var(--teal);border-radius:6px;text-decoration:none;font-size:14px}.link-button:hover{background:var(--soft)}@media(max-width:790px){.layout{grid-template-columns:1fr;padding:16px;gap:16px}.side{position:static;display:flex;overflow:auto;gap:6px;white-space:nowrap}.side strong{display:none}.side a{border:1px solid var(--line);border-radius:5px;padding:5px 9px}.section{padding:20px}.metrics{grid-template-columns:repeat(2,1fr)}.top-inner{padding:20px 20px 30px}.topbar{padding-bottom:26px}.figs{grid-template-columns:1fr}}@media print{body{background:white;font-size:11pt}.layout{display:block;padding:0;max-width:none}.side,.topbar,.links,details{display:none}.top{background:white;color:var(--ink)}.top-inner{padding:0 0 14px}.top h1{font-size:26pt}.subtitle,.course{color:var(--muted)}.section{border:0;border-radius:0;padding:12px 0;margin:0}h2,h3{break-after:avoid}figure,table,.note,.metrics{break-inside:avoid}a{color:inherit;text-decoration:none}.figs{grid-template-columns:1fr 1fr}figure img{max-height:240px;object-fit:contain}.section+.section{border-top:1px solid var(--line)}}
+body.dark{--ink:#e5efed;--muted:#a8bcb8;--teal:#6ec6bb;--line:#2d4947;--paper:#162827;--bg:#0f1c1c;--soft:#1f3836}body.dark h2,body.dark h3{color:#d8ece8}body.dark .note{background:#1b3230}body.dark thead th{background:#1e3634}body.dark .side a{color:#bfd2ce}body.dark pre{background:#0b1515;color:#dff0ed}body.dark .copy-r{background:#162827;color:#7bd0c5;border-color:#355956}body.dark figure img,body.dark iframe{background:#fff}@media print{.topbar{display:none!important}}</style><style>.editor-code[open]>summary{margin-bottom:8px}.editor-code pre{max-height:430px;overflow:auto}.editor-code figure img{max-height:none}.figs figure{align-self:start}.side a{font-size:13px}.top-inner{padding-bottom:34px}.section h3{border-top:1px solid var(--line);padding-top:18px}.section h3:first-of-type{border-top:0;padding-top:0}.editor-code summary:hover{color:#184f46}.section .source a{word-break:break-word}.top h1{font-size:clamp(30px,4vw,46px)}@media print{.editor-code[open]{display:block}.editor-code[open] pre{max-height:none;white-space:pre-wrap}}body.dark{--ink:#e5efed;--muted:#a8bcb8;--teal:#6ec6bb;--line:#2d4947;--paper:#162827;--bg:#0f1c1c;--soft:#1f3836}body.dark h2,body.dark h3{color:#d8ece8}body.dark .note{background:#1b3230}body.dark thead th{background:#1e3634}body.dark .side a{color:#bfd2ce}body.dark pre{background:#0b1515;color:#dff0ed}body.dark .copy-r{background:#162827;color:#7bd0c5;border-color:#355956}body.dark figure img,body.dark iframe{background:#fff}@media print{.topbar{display:none!important}}</style><style>.copy-r{display:block;margin:8px 0 0 auto;font:inherit;font-size:12px;color:#12665f;border:1px solid #b5cfc6;background:#fff;border-radius:4px;padding:4px 9px;cursor:pointer}.copy-r:hover{background:#e5f1eb}@media print{.copy-r{display:none}}body.dark{--ink:#e5efed;--muted:#a8bcb8;--teal:#6ec6bb;--line:#2d4947;--paper:#162827;--bg:#0f1c1c;--soft:#1f3836}body.dark h2,body.dark h3{color:#d8ece8}body.dark .note{background:#1b3230}body.dark thead th{background:#1e3634}body.dark .side a{color:#bfd2ce}body.dark pre{background:#0b1515;color:#dff0ed}body.dark .copy-r{background:#162827;color:#7bd0c5;border-color:#355956}body.dark figure img,body.dark iframe{background:#fff}@media print{.topbar{display:none!important}}</style><style>.ssbtn-default{position:absolute;z-index:1000000000;background:none;border:none;outline:none;right:0;cursor:pointer;width:26px;height:26px;margin:0;padding:0;top:8px;right:8px;opacity:.6;pointer-events:all;transition-duration:.25s}.ssbtn-default:hover{opacity:1 !important;transition-duration:.25s}.ssbtn-default .fade{transition-duration:5s;opacity:0}.ssbtn-default svg{filter:drop-shadow(0px 2px 2px rgba(0, 0, 0, 0.5))}.ssbtn-youtube{background:none;border:none;box-sizing:border-box}ytd-watch-flexy .ytp-right-controls-left .ssbtn-youtube svg{margin:1px auto;width:22px;height:auto}.ytp-embed .ytp-right-controls .ssbtn-youtube{width:20px !important;margin-right:15px !important}ytd-shorts ytd-shorts-player-controls #right-controls .ssbtn-youtube{pointer-events:auto;width:48px;padding:12px;position:relative}ytd-shorts ytd-shorts-player-controls #right-controls .ssbtn-youtube:hover::after{content:"";display:block;position:absolute;border-radius:28px;background-color:hsla(0,0%,100%,.1);inset:4px}.ytwPlayerTopControlsPlayerControlsTopRight .ssbtn-youtube{max-height:48px;padding:12px;min-width:48px}.ytwPlayerTopControlsPlayerControlsTopRight .ssbtn-youtube svg{width:auto}.ssbtn-vimeo{height:2rem !important;width:2rem !important;margin-top:8px !important;justify-self:flex-end}.ssbtn-vimeo button{width:100% !important;height:100% !important}.ssbtn-vimeo button svg{width:19px}.ssbtn-netflix{background:none;border:none;cursor:pointer;width:4rem;margin:0 .5rem;display:inline-block;flex-shrink:0}.ssbtn-netflix>svg{transform:translateY(-0.5rem)}.ssbtn-netflix:hover{transform:scale(1.2);transition-duration:.25s}.ssbtn-hulu{width:27px;margin-top:4px;margin-right:10px;opacity:.7;cursor:pointer}.ssbtn-hulu:hover{opacity:1}.ssbtn-amazon{outline:none;cursor:pointer;opacity:.8;padding:0;cursor:pointer;border-radius:100px;position:relative;z-index:1;display:flex;align-items:center;justify-content:center}.ssbtn-amazon:hover{opacity:1}@media(min-width: 1200px){.ssbtn-amazon{margin-right:1.5vw}.ssbtn-amazon svg{height:1.5vw;width:1.5vw}}@media(max-width: 1199px){.ssbtn-amazon{width:38px;height:38px}.ssbtn-amazon svg{height:18px;width:18px}}.ssbtn-max{width:24px;height:24px;margin:4px;padding:12px;box-sizing:content-box;position:relative;opacity:.7;cursor:pointer;display:flex;justify-content:center;align-items:center}.ssbtn-max:hover{opacity:1;transform:scale(1.2)}.ssbtn-max svg{width:24px;height:24px}.ssbtn-disney{opacity:1;z-index:1000000000;position:relative;pointer-events:all !important;cursor:pointer}.ssbtn-disney:hover{opacity:.8}.ssbtn-disney svg{width:27px !important;height:31px !important;padding-top:4px;margin-right:7px}.ssbtn-apple{cursor:pointer;opacity:.7}.ssbtn-apple:hover{opacity:1}.ssbtn-apple svg{width:22px !important;height:22px !important;margin-right:2px !important}.ssbtn-peacock{width:3.5rem;height:3.5rem;padding:1rem;opacity:.7;cursor:pointer}.ssbtn-peacock:hover{opacity:1}.kHbLHC1E6j.pv9vV5fjSr .ssbtn-peacock{opacity:0}.ssbtn-frameio{display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:.7;width:32px;height:32px;border-radius:6px}.ssbtn-frameio:hover{background-color:#1f1f1f}.ssbtn-frameio svg{width:18px !important;height:18px !important}.ssbtn-crunchyroll{width:calc(var(--kat-spacing)*44) !important;padding:10px !important;position:relative !important;opacity:.75}.ssbtn-crunchyroll:hover{opacity:1}.ssbtn-crunchyroll:hover::before{content:"" !important;position:absolute !important;inset:0 !important;border-radius:100px !important;background-color:#272727 !important;width:100% !important;height:100% !important;z-index:0 !important}.ssbtn-crunchyroll svg{padding:0 2px 2px !important;align-self:center !important;position:relative !important;z-index:1 !important}.ssbtn-viki{font-size:.875rem;height:calc(2.875rem + .625*(100vw - 37.5rem)/42.5);padding:calc(.529412rem + .588235vw);border-radius:50%;cursor:pointer}.ssbtn-viki:hover{background-color:#485263;transform:scale(calc(var(--btn-scale) * 1.1))}.teststyles1234{opacity:.5}body.ssTakeScreenshot.ss-netflix [data-uia=video-canvas]{z-index:10000000}body.ssTakeScreenshot.ss-netflix video{background-color:#000}body.ssTakeScreenshot.ss-netflix .player-timedtext{display:none !important}body.ssTakeScreenshot.ss-netflix.showSubs .player-timedtext{display:block !important}body.ssTakeScreenshot.ss-amazon .dv-player-fullscreen video{z-index:99999999 !important}body.ssTakeScreenshot.ss-amazon.showSubs .atvwebplayersdk-captions-text{z-index:999999999 !important;position:relative;opacity:1 !important}body.ssTakeScreenshot.ss-disney disney-web-player-ui>*{display:none !important}body.ssTakeScreenshot.ss-disney.showSubs timed-text-override-region{display:block !important}body.ssTakeScreenshot.ss-hulu .ContentPlayer__contentArea{z-index:10000000000;position:relative}body.ssTakeScreenshot.ss-hulu .ClosedCaption{display:none}body.ssTakeScreenshot.ss-hulu.showSubs .ClosedCaption{display:block}body.ssTakeScreenshot.ss-max video{z-index:99999999;position:relative}body.ssTakeScreenshot.ss-max.showSubs [data-testid=caption_renderer_overlay]{z-index:999999999;position:relative;width:100%;height:100%;display:block !important}body.ssTakeScreenshot.ss-youtube .html5-video-container,body.ssTakeScreenshot.ss-youtube .ytp-caption-window-container{z-index:999999999 !important}body.ssTakeScreenshot.ss-apple #apple-music-video-player{z-index:999999999 !important}body.ssTakeScreenshot.ss-apple .video-player-scrim{display:none}body.ssTakeScreenshot.ss-apple video::cue{visibility:hidden}body.ssTakeScreenshot.ss-apple.showSubs video::cue{visibility:visible}body.ssTakeScreenshot.ss-peacock video{z-index:999999999 !important;position:relative}body.ssTakeScreenshot.ss-peacock.showSubs [data-t=subtitles]{z-index:9999999999 !important}body.ssTakeScreenshot.ss-peacock.showSubs [data-t=subtitles]>*{bottom:15% !important;margin-top:auto !important}body.ssTakeScreenshot.ss-crunchyroll video{z-index:999999999 !important}body.ssTakeScreenshot.ss-crunchyroll .katamariDesktop{display:none !important}body.ssTakeScreenshot.ss-crunchyroll.showSubs .bitmovinplayer-poster+div{z-index:9999999999 !important}body.ssTakeScreenshot.ss-viki video{z-index:999999999 !important}body.ssTakeScreenshot.ss-viki.showSubs .vjs-text-track-display{z-index:9999999999 !important}:host-context(body.ssbtn-over) [data-pointer-mask-svg=true]{display:none !important}
+body.dark{--ink:#e5efed;--muted:#a8bcb8;--teal:#6ec6bb;--line:#2d4947;--paper:#162827;--bg:#0f1c1c;--soft:#1f3836}body.dark h2,body.dark h3{color:#d8ece8}body.dark .note{background:#1b3230}body.dark thead th{background:#1e3634}body.dark .side a{color:#bfd2ce}body.dark pre{background:#0b1515;color:#dff0ed}body.dark .copy-r{background:#162827;color:#7bd0c5;border-color:#355956}body.dark figure img,body.dark iframe{background:#fff}@media print{.topbar{display:none!important}}</style><link rel="stylesheet" href="chrome-extension://ppkojackhibeogijphhfnamhemklmial/css/ScreenshotControl.css"><link type="text/css" rel="stylesheet" href="chrome-extension://fheoggkfdfchfphceeifdbepaooicaho/css/mcafee_fonts.css"></head>
+<body class=""><header class="top"><div class="top-inner"><div class="topbar"><a href="https://williamchiu88.github.io/work1/course-final.html">完整十週原始作業 →</a><div class="top-actions"><button id="theme-toggle" type="button">深色／淺色</button><button type="button" onclick="window.print()">列印／另存 PDF</button></div></div><p class="course">進階統計學期末報告</p><h1>HIV 治療方式、CD4 變化與研究終點事件之關聯</h1><p class="subtitle">ACTG 175 公開資料｜W01–W10 進階統計學應用與 R 實作</p></div></header>
+<div class="layout"><nav class="side" aria-label="報告目錄"><strong>報告目錄</strong><a href="#data">一、研究資料與前處理｜W01</a><a href="#describe">二、描述統計與流行病學指標｜W02</a><a href="#visual">三、資料視覺化｜W03</a><a href="#distribution">四、機率分布與相關分析｜W04–W05</a><a href="#comparison">五、群組差異與無母數檢定｜W06–W08</a><a href="#regression">六、回歸分析與研究終點｜W09–W10</a></nav><main><section class="section" id="data"><h2>一、研究資料與前處理｜W01</h2><p><strong>我想知道什麼？</strong>這份報告使用 ACTG 175 公開的 HIV 臨床試驗資料，想了解三件事：大家治療前後的 CD4 細胞數（用來代表免疫狀態）有沒有改變？不同治療組之間差多少？以及哪些條件和追蹤 CD4 或研究終點事件有關？</p><div class="metrics"><div class="metric"><b>2,139</b><span>受試者</span></div><div class="metric"><b>24</b><span>原始欄位</span></div><div class="metric"><b>4</b><span>治療組別</span></div><div class="metric"><b>521</b><span>觀察到研究終點事件</span></div></div><div class="tablewrap"><table><caption>主要研究變項</caption><thead><tr><th>R 變項</th><th>中文意義</th><th>資料型態</th></tr></thead><tbody><tr><td>trt</td><td>四種治療組別（ZDV、ZDV+ddI、ZDV+Zal、ddI）</td><td>類別</td></tr><tr><td>treat</td><td>兩大治療類型（僅 ZDV／其他療法）</td><td>類別</td></tr><tr><td>cd40</td><td>基線 CD4 細胞數（治療前）</td><td>離散計數</td></tr><tr><td>cd420</td><td>第 20 ± 5 週 CD4 細胞數（追蹤後）</td><td>離散計數</td></tr><tr><td>age / wtkg</td><td>基線年齡／基線體重</td><td>連續數值</td></tr><tr><td>str2 / strat</td><td>先前是否有治療史／治療經驗長短</td><td>類別</td></tr><tr><td>offtrt</td><td>是否曾停止指定治療</td><td>類別</td></tr><tr><td>label</td><td>是否觀察到研究終點事件</td><td>二元類別</td></tr></tbody></table></div><p>這裡的 <code>label</code>（研究終點事件指標）是指受試者在研究期間出現「CD4 下降至少 50%、病情進展到 AIDS 或死亡」其中任何一種情況；「未觀察到事件」只是研究結束前沒看到，不代表之後永遠不會發生。</p><p class="method"><strong>為什麼要做這一步？</strong>拿到一份新資料不能直接跑統計，要先檢查有幾筆資料、有沒有缺漏，並把原本用 0、1、2、3 記的類別欄位轉成看得懂的中文標籤（Factor），R 才不會把代碼誤當成數字來算。<b>這個整理版本把整份報告會用到的套件載入和 Factor 轉換全部集中在這裡做一次</b>，後面幾週直接看各單元的核心分析就好。</p><details class="editor-code"><summary>W01｜共用前置設定：載入套件、資料檢查與 Factor 轉換（全報告只做一次）</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 一次載入整份報告會用到的套件（後面各週不再重複貼這段）
+library(tidyverse)         # 資料整理與畫圖（含 ggplot2、dplyr）
+library(gt)                # 製作漂亮表格
+library(psych)             # W02：一次算描述統計（describe）
+library(corrplot)          # W05：畫相關係數熱圖
+library(effectsize)        # W06–W07：算效果量 Cohen&#39;s d
+library(car)               # W07、W09：Levene 檢定與 VIF 檢查
+library(rstatix)           # W07–W08：事後比較與無母數檢定
+library(lm.beta)           # W09：算標準化回歸係數
+library(pROC)              # W10：畫 ROC 曲線與算 AUC
+library(ResourceSelection) # W10：Hosmer-Lemeshow 檢定
+
+# 先看資料有幾筆、幾欄、前 6 筆長怎樣，以及有沒有缺失值（空值）
+dim(hiv)
+head(hiv)
+str(hiv)
+summary(hiv)
+colSums(is.na(hiv))
+sum(is.na(hiv))
+
+# 把原本用數字代碼記的 15 個類別欄位，一次全部轉成看得懂的中文標籤（Factor）
+hiv$trt     &lt;- factor(hiv$trt, levels = c(0, 1, 2, 3),
+                      labels = c(&quot;ZDV&quot;, &quot;ZDV+ddI&quot;, &quot;ZDV+Zal&quot;, &quot;ddI&quot;))
+hiv$hemo    &lt;- factor(hiv$hemo, levels = c(0, 1), labels = c(&quot;否&quot;, &quot;是&quot;))
+hiv$homo    &lt;- factor(hiv$homo, levels = c(0, 1), labels = c(&quot;否&quot;, &quot;是&quot;))
+hiv$drugs   &lt;- factor(hiv$drugs, levels = c(0, 1), labels = c(&quot;無&quot;, &quot;有&quot;))
+hiv$oprior  &lt;- factor(hiv$oprior, levels = c(0, 1), labels = c(&quot;無&quot;, &quot;有&quot;))
+hiv$z30     &lt;- factor(hiv$z30, levels = c(0, 1), labels = c(&quot;否&quot;, &quot;是&quot;))
+hiv$zprior  &lt;- factor(hiv$zprior, levels = c(0, 1), labels = c(&quot;否&quot;, &quot;是&quot;))
+hiv$race    &lt;- factor(hiv$race, levels = c(0, 1), labels = c(&quot;白人&quot;, &quot;非白人&quot;))
+hiv$gender  &lt;- factor(hiv$gender, levels = c(0, 1), labels = c(&quot;女&quot;, &quot;男&quot;))
+hiv$str2    &lt;- factor(hiv$str2, levels = c(0, 1), labels = c(&quot;無治療史&quot;, &quot;有治療史&quot;))
+hiv$strat   &lt;- factor(hiv$strat, levels = c(1, 2, 3),
+                      labels = c(&quot;未曾治療&quot;, &quot;超過1週至52週&quot;, &quot;超過52週&quot;))
+hiv$symptom &lt;- factor(hiv$symptom, levels = c(0, 1), labels = c(&quot;無症狀&quot;, &quot;有症狀&quot;))
+hiv$treat   &lt;- factor(hiv$treat, levels = c(0, 1), labels = c(&quot;僅ZDV&quot;, &quot;其他療法&quot;))
+hiv$offtrt  &lt;- factor(hiv$offtrt, levels = c(0, 1), labels = c(&quot;否&quot;, &quot;是&quot;))
+# label 對應 UCI 的 cid，記錄受試者在研究期間有沒有發生惡化終點事件
+hiv$label   &lt;- factor(hiv$label, levels = c(0, 1),
+                      labels = c(&quot;未觀察到事件&quot;, &quot;發生研究終點事件&quot;))
+
+# 確認轉換後的結構、標籤名稱、各組人數，並再檢查一次空值
+str(hiv)
+levels(hiv$trt)
+levels(hiv$gender)
+levels(hiv$label)
+table(hiv$trt)
+sum(is.na(hiv))</code></pre></details><div class="note"><p><b>看到什麼結果？／結果代表什麼？</b>這份資料總共有 2,139 位受試者、24 個欄位，檢查後<b>沒有任何缺失值</b>，15 個類別欄位也已全部轉成中文標籤（其餘 9 個是數值欄位），可以直接開始做後面所有分析。</p></div><p class="source"><a href="https://archive.ics.uci.edu/dataset/890/aids+clinical+trials+group+study+175">UCI 資料來源</a> · <a href="https://williamchiu88.github.io/work1/course-final.html">完整 W01 譯碼表及 Kaggle／UCI 核對</a> · <a href="https://drjackchang.github.io/advstat/week01.html">W01 教材</a> · <a href="https://williamchiu88.github.io/work1/results/W01/w01-output.txt">W01 檢查紀錄</a></p></section><section class="section" id="describe"><h2>二、描述統計與流行病學指標｜W02</h2><p><strong>我想知道什麼？</strong>這些受試者原本大概幾歲、多重、免疫力（CD4）狀況怎麼樣？另外，以前有沒有接受過治療的人，後來「停止指定治療」的比例有沒有差別？</p><p class="method"><strong>為什麼要選這個方法？</strong>做任何進階分析前，都要先用描述統計看看資料的基本長相。像年齡（<code>age</code>）、體重（<code>wtkg</code>）和 CD4（<code>cd40</code>、<code>cd420</code>）這類數字，適合看平均數、標準差和中位數；先前治療經驗（<code>strat</code>）是類別，適合算人數和百分比；至於比較「有治療史」和「沒治療史」兩組誰比較容易停止指定治療（<code>offtrt</code>），就可以用相對危險性（RR）把兩組比例相除來比較。</p><details class="editor-code"><summary>W02｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt、psych 和 Factor 轉換已在 W01 做完，這裡直接做分析
+
+# 算出年齡、體重、基線與追蹤 CD4 的基本統計量（人數、平均、標準差、中位數等）
+desc_raw &lt;- describe(
+  hiv |&gt; select(age, wtkg, cd40, cd420)
+)
+
+# 把剛剛算出來的統計結果整理成要放進表格的欄位
+table1_data &lt;- data.frame(
+  變項     = c(&quot;基線年齡（歲）&quot;, &quot;基線體重（kg）&quot;,
+               &quot;基線 CD4（cells/mm&#179;）&quot;, &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;),
+  n        = as.integer(desc_raw$n),
+  Mean     = round(desc_raw$mean, 2),
+  SD       = round(desc_raw$sd, 2),
+  Median   = round(desc_raw$median, 2),
+  Min      = round(desc_raw$min, 2),
+  Max      = round(desc_raw$max, 2),
+  Skewness = round(desc_raw$skew, 2)
+)
+
+# 用 gt 把整理好的數字排成漂亮的表1（主要連續變項描述統計）
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. 主要連續變項描述統計&quot;
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;集中趨勢&quot;,
+    columns = c(Mean, Median)
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;離散程度&quot;,
+    columns = c(SD, Min, Max)
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. N = 2,139。偏態係數絕對值大於 1 時視為明顯偏態。&quot;
+  ) |&gt;
+  cols_label(
+    變項     = &quot;變項&quot;,
+    n        = &quot;n&quot;,
+    Mean     = &quot;Mean&quot;,
+    SD       = &quot;SD&quot;,
+    Median   = &quot;Median&quot;,
+    Min      = &quot;Min&quot;,
+    Max      = &quot;Max&quot;,
+    Skewness = &quot;Skewness&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -變項) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 變項) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_spanners()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 依照四種治療組別，分別算出大家一開始（基線）CD4 的平均數、中位數和四分位數
+table2_data &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  summarise(
+    n      = n(),
+    Mean   = round(mean(cd40), 2),
+    SD     = round(sd(cd40), 2),
+    Median = round(median(cd40), 2),
+    Q1     = round(quantile(cd40, 0.25), 2),
+    Q3     = round(quantile(cd40, 0.75), 2),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  rename(治療組別 = trt)
+
+# 用 gt 把各組基線 CD4 的結果排成表2
+table2 &lt;- table2_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表2. 各治療組基線 CD4 描述統計&quot;
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;集中趨勢&quot;,
+    columns = c(Mean, Median)
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;四分位數&quot;,
+    columns = c(Q1, Q3)
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. 單位為 cells/mm&#179;。Q1、Q3 分別是第25及第75百分位。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -治療組別) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 治療組別) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_spanners()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 統計受試者在試驗前接受治療的時間分布，並算出百分比與累積百分比
+table3_data &lt;- hiv |&gt;
+  count(strat) |&gt;
+  mutate(
+    百分比     = round(n / sum(n) * 100, 1),
+    累積百分比 = round(cumsum(百分比), 1)
+  ) |&gt;
+  rename(先前治療經驗 = strat, 人數 = n)
+
+# 用 gt 把先前治療經驗分布排成表3
+table3 &lt;- table3_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表3. 先前治療經驗分布&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. N = 2,139。百分比以 % 表示，依先前治療時間由短至長累加。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -先前治療經驗) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 先前治療經驗) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 畫圖1：基線 CD4 直方圖，並加上橘色平均數虛線和綠色中位數虛線方便比較
+figure1 &lt;- ggplot(hiv, aes(x = cd40)) +
+  geom_histogram(bins = 20,
+                 fill = &quot;#85B7EB&quot;,
+                 color = &quot;white&quot;) +
+  geom_vline(xintercept = mean(hiv$cd40),
+             color = &quot;#D85A30&quot;,
+             linetype = &quot;dashed&quot;,
+             linewidth = 0.9) +
+  geom_vline(xintercept = median(hiv$cd40),
+             color = &quot;#1D9E75&quot;,
+             linetype = &quot;dashed&quot;,
+             linewidth = 0.9) +
+  annotate(&quot;text&quot;,
+           x     = mean(hiv$cd40) + 120,
+           y     = 465,
+           label = paste0(&quot;平均數 = &quot;,
+                          round(mean(hiv$cd40), 1)),
+           color = &quot;#D85A30&quot;, size = 3.5, family = &quot;Microsoft JhengHei&quot;) +
+  annotate(&quot;text&quot;,
+           x     = median(hiv$cd40) - 120,
+           y     = 430,
+           label = paste0(&quot;中位數 = &quot;,
+                          round(median(hiv$cd40), 1)),
+           color = &quot;#1D9E75&quot;, size = 3.5, family = &quot;Microsoft JhengHei&quot;) +
+  labs(
+    title   = &quot;圖1. 基線 CD4 分布&quot;,
+    x       = &quot;基線 CD4（cells/mm&#179;）&quot;,
+    y       = &quot;人數（人）&quot;,
+    caption = &quot;註. 橘線標示平均數，綠線標示中位數。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 畫圖2：用盒鬚圖加上散點，一眼比較四種治療組一開始的 CD4 分布有沒有差不多
+figure2 &lt;- ggplot(hiv, aes(x = trt, y = cd40,
+                            fill = trt)) +
+  geom_boxplot(alpha = 0.6,
+               outlier.shape = 21,
+               outlier.fill  = &quot;white&quot;,
+               outlier.size  = 2) +
+  geom_jitter(width = 0.15, alpha = 0.25, size = 1.2) +
+  scale_fill_manual(
+    values = c(&quot;ZDV&quot;     = &quot;#F5C4B3&quot;,
+               &quot;ZDV+ddI&quot; = &quot;#9FE1CB&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#85B7EB&quot;,
+               &quot;ddI&quot;     = &quot;#C6B7E6&quot;)
+  ) +
+  labs(
+    title   = &quot;圖2. 各治療組基線 CD4 分布&quot;,
+    x       = &quot;治療組別&quot;,
+    y       = &quot;基線 CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 中線是中位數，盒子涵蓋 Q1 至 Q3，散點代表個別受試者。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 畫圖3：用長條圖呈現三種先前治療經驗的人數與百分比
+figure3 &lt;- hiv |&gt;
+  count(strat) |&gt;
+  mutate(pct = round(n / sum(n) * 100, 1)) |&gt;
+  ggplot(aes(x = strat, y = pct, fill = strat)) +
+  geom_col(alpha = 0.8, width = 0.6) +
+  geom_text(
+    aes(label = paste0(pct, &quot;%\n(n=&quot;, n, &quot;)&quot;)),
+    vjust = -0.4, size = 3.5
+  ) +
+  scale_fill_manual(
+    values = c(&quot;未曾治療&quot;       = &quot;#F5C4B3&quot;,
+               &quot;超過1週至52週&quot;  = &quot;#9FE1CB&quot;,
+               &quot;超過52週&quot;       = &quot;#85B7EB&quot;)
+  ) +
+  scale_y_continuous(limits = c(0, 65)) +
+  labs(
+    title   = &quot;圖3. 先前治療經驗分布&quot;,
+    x       = &quot;先前治療經驗&quot;,
+    y       = &quot;百分比（%）&quot;,
+    caption = &quot;註. N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 算出全體「停止指定治療」的比例，再比較有治療史 vs 無治療史的風險倍數（RR）
+n_stop          &lt;- sum(hiv$offtrt == &quot;是&quot;, na.rm = TRUE)
+n_total         &lt;- nrow(hiv)
+stop_proportion &lt;- n_stop / n_total
+
+hiv_rr &lt;- hiv |&gt;
+  mutate(prior = ifelse(str2 == &quot;有治療史&quot;,
+                        &quot;有治療史&quot;, &quot;無治療史&quot;))
+
+tbl_2x2    &lt;- table(hiv_rr$prior, hiv_rr$offtrt)
+rate_prior &lt;- tbl_2x2[&quot;有治療史&quot;, &quot;是&quot;] /
+              rowSums(tbl_2x2)[&quot;有治療史&quot;]
+rate_none  &lt;- tbl_2x2[&quot;無治療史&quot;, &quot;是&quot;] /
+              rowSums(tbl_2x2)[&quot;無治療史&quot;]
+RR         &lt;- rate_prior / rate_none
+
+# 把全體與兩組停止指定治療的比例和 RR 整理成表4
+table4_data &lt;- data.frame(
+  指標 = c(&quot;全體停止指定治療比例&quot;,
+            &quot;有治療史組停止指定治療比例&quot;,
+            &quot;無治療史組停止指定治療比例&quot;,
+            &quot;相對危險性（RR）&quot;),
+  數值 = c(
+    paste0(round(stop_proportion * 100, 1),
+           &quot;% (&quot;, n_stop, &quot;/&quot;, n_total, &quot;)&quot;),
+    paste0(round(rate_prior * 100, 1), &quot;%&quot;),
+    paste0(round(rate_none  * 100, 1), &quot;%&quot;),
+    as.character(round(RR, 2))
+  ),
+  說明 = c(
+    &quot;第96 &#177; 5週前曾停止指定治療的受試者&quot;,
+    &quot;試驗前有抗反轉錄病毒治療史&quot;,
+    &quot;試驗前無抗反轉錄病毒治療史&quot;,
+    &quot;有治療史組相對於無治療史組的風險倍數&quot;
+  )
+)
+
+table4 &lt;- table4_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表4. 停止指定治療比例與相對危險性&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. RR 為未調整的相對危險性，以有治療史組比例除以無治療史組比例。&quot;
+  ) |&gt;
+  cols_align(align = &quot;left&quot;, columns = everything()) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 把做好的圖和表格都印出來看
+print(table1)
+print(table2)
+print(table3)
+print(figure1)
+print(figure2)
+print(figure3)
+print(table4)</code></pre></details><div class="tablewrap"><p class="small"><b>表 1　主要連續變項描述統計（CD4 單位：cells/mm³）</b>（<a href="https://williamchiu88.github.io/work1/results/W02/table1.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W02/table1.html" title="表 1　主要連續變項描述統計（CD4 單位：cells/mm³）" width="100%" height="265" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div><div class="note"><p><b>看到什麼結果？／結果代表什麼？</b>受試者平均年齡是 35.25 歲。基線 CD4（治療前）平均 350.50、中位數 340，到了第 20 ± 5 週平均來到 371.31、中位數 353。看起來全體的 CD4 稍微變高了，但這只是先看大概數字，是不是真的有明顯差異，後面還會用統計檢定正式確認。</p></div><div class="tablewrap"><p class="small"><b>表 2　各治療組基線 CD4 描述統計</b>（<a href="https://williamchiu88.github.io/work1/results/W02/table2.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W02/table2.html" title="表 2　各治療組基線 CD4 描述統計" width="100%" height="275" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div><div class="tablewrap"><p class="small"><b>表 3　先前治療經驗分布（strat）</b>（<a href="https://williamchiu88.github.io/work1/results/W02/table3.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W02/table3.html" title="表 3　先前治療經驗分布（strat）" width="100%" height="225" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div><div class="tablewrap"><p class="small"><b>表 4　停止指定治療比例與相對危險性（RR）</b>（<a href="https://williamchiu88.github.io/work1/results/W02/table4.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W02/table4.html" title="表 4　停止指定治療比例與相對危險性（RR）" width="100%" height="240" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div><div class="note"><p><b>看到什麼結果？／結果代表什麼？</b>各組治療前的基線 CD4 相當接近（表 2）；先前治療經驗以「未曾治療」最多，占 41.4%（表 3）。全體有 36.3%（776/2,139）在期間內停止指定治療，有治療史組（35.2%）比無治療史組（37.8%）略低，未調整 RR = 0.93。這裡要提醒：「停止指定治療（<code>offtrt</code>）」和 W10 要看的「研究終點惡化事件（<code>label</code>）」是不同指標，而且這只是試驗裡的比例，不能用來推估一般人的 HIV 盛行率。</p></div><p class="source">原始成果：<a href="https://github.com/williamchiu88/work1/tree/main/results/W02">R 腳本、圖表與 CSV</a> · <a href="https://drjackchang.github.io/advstat/week02.html">W02 教材</a></p></section><section class="section" id="visual"><h2>三、資料視覺化｜W03</h2><p><strong>為什麼要做？</strong>光看平均數很難知道資料有沒有偏斜、不同組是不是重疊很多，所以我一次用五種圖搭配一張摘要表，把資料「畫出來看」：直方圖和密度圖用來觀察 <code>cd420</code>（第 20 ± 5 週 CD4 細胞數）的整體形狀，盒鬚圖用來比較四種治療組（<code>trt</code>）的位置和分散程度，長條圖確認各組人數分配均不均勻，散點圖則先看治療前（<code>cd40</code>）和治療後（<code>cd420</code>）有沒有一起上升或下降的關係。</p><details class="editor-code"><summary>W03｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt、ggplot2 和 Factor 轉換已在 W01 做完，這裡直接畫圖與製表
+
+# 畫圖1：第20 &#177; 5週 CD4 的直方圖，並畫上橘色平均數線和綠色中位數線，看整體分布有沒有偏斜
+figure1 &lt;- ggplot(hiv, aes(x = cd420)) +
+  geom_histogram(bins = 20,
+                 fill = &quot;#85B7EB&quot;,
+                 color = &quot;white&quot;) +
+  geom_vline(xintercept = mean(hiv$cd420),
+             color = &quot;#D85A30&quot;,
+             linetype = &quot;dashed&quot;,
+             linewidth = 0.9) +
+  geom_vline(xintercept = median(hiv$cd420),
+             color = &quot;#1D9E75&quot;,
+             linetype = &quot;dashed&quot;,
+             linewidth = 0.9) +
+  annotate(&quot;text&quot;,
+           x     = mean(hiv$cd420) + 145,
+           y     = 420,
+           label = paste0(&quot;平均數 = &quot;,
+                          round(mean(hiv$cd420), 1)),
+           color = &quot;#D85A30&quot;, size = 3.5, family = &quot;Microsoft JhengHei&quot;) +
+  annotate(&quot;text&quot;,
+           x     = median(hiv$cd420) - 145,
+           y     = 385,
+           label = paste0(&quot;中位數 = &quot;,
+                          round(median(hiv$cd420), 1)),
+           color = &quot;#1D9E75&quot;, size = 3.5, family = &quot;Microsoft JhengHei&quot;) +
+  labs(
+    title   = &quot;圖1. 第20 &#177; 5週 CD4 分布&quot;,
+    x       = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;,
+    y       = &quot;人數（人）&quot;,
+    caption = &quot;註. 橘線標示平均數，綠線標示中位數。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.margin  = margin(5.5, 14, 5.5, 5.5),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 畫圖2：把四種治療組的密度曲線疊在一起，比較各組 CD4 數值集中的位置
+figure2 &lt;- ggplot(hiv, aes(x = cd420, fill = trt)) +
+  geom_density(alpha = 0.5) +
+  scale_fill_manual(
+    values = c(&quot;ZDV&quot;     = &quot;#F5C4B3&quot;,
+               &quot;ZDV+ddI&quot; = &quot;#9FE1CB&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#85B7EB&quot;,
+               &quot;ddI&quot;     = &quot;#C6B7E6&quot;),
+    name = &quot;治療組別&quot;
+  ) +
+  labs(
+    title   = &quot;圖2. 各治療組第20 &#177; 5週 CD4 密度分布&quot;,
+    x       = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;,
+    y       = &quot;密度&quot;,
+    caption = &quot;註. 各色曲線顯示各組 CD4 數值分布的相對集中程度。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 畫圖3：用盒鬚圖加上個別散點，比較四種治療組追蹤 CD4 的中位數和分散範圍
+figure3 &lt;- ggplot(hiv, aes(x = trt, y = cd420,
+                            fill = trt)) +
+  geom_boxplot(alpha = 0.6,
+               outlier.shape = 21,
+               outlier.fill  = &quot;white&quot;,
+               outlier.size  = 2) +
+  geom_jitter(width = 0.15, alpha = 0.25, size = 1.2) +
+  scale_fill_manual(
+    values = c(&quot;ZDV&quot;     = &quot;#F5C4B3&quot;,
+               &quot;ZDV+ddI&quot; = &quot;#9FE1CB&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#85B7EB&quot;,
+               &quot;ddI&quot;     = &quot;#C6B7E6&quot;)
+  ) +
+  labs(
+    title   = &quot;圖3. 各治療組第20 &#177; 5週 CD4 比較&quot;,
+    x       = &quot;治療組別&quot;,
+    y       = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 盒內中線是中位數，盒子涵蓋 Q1 至 Q3，散點代表個別受試者。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 畫圖4：用長條圖看四種治療組的人數和百分比，確認分組是否均勻
+figure4 &lt;- hiv |&gt;
+  count(trt) |&gt;
+  mutate(pct = round(n / sum(n) * 100, 1)) |&gt;
+  ggplot(aes(x = trt, y = pct, fill = trt)) +
+  geom_col(alpha = 0.8, width = 0.6) +
+  geom_text(
+    aes(label = paste0(pct, &quot;%\n(n=&quot;, n, &quot;)&quot;)),
+    vjust = -0.4, size = 3.5
+  ) +
+  scale_fill_manual(
+    values = c(&quot;ZDV&quot;     = &quot;#F5C4B3&quot;,
+               &quot;ZDV+ddI&quot; = &quot;#9FE1CB&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#85B7EB&quot;,
+               &quot;ddI&quot;     = &quot;#C6B7E6&quot;)
+  ) +
+  scale_y_continuous(limits = c(0, 65)) +
+  labs(
+    title   = &quot;圖4. 各治療組人數分布&quot;,
+    x       = &quot;治療組別&quot;,
+    y       = &quot;百分比（%）&quot;,
+    caption = &quot;註. 百分比以全體受試者為分母。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 畫圖5：用散點圖看治療前（基線）和第20 &#177; 5週 CD4 的關係，並加上一條全體趨勢線
+figure5 &lt;- ggplot(hiv, aes(x = cd40, y = cd420,
+                            color = trt)) +
+  geom_point(alpha = 0.5, size = 1.8) +
+  geom_smooth(method = &quot;lm&quot;, se = TRUE,
+              color = &quot;#333333&quot;, linewidth = 0.8,
+              aes(group = 1)) +
+  scale_color_manual(
+    values = c(&quot;ZDV&quot;     = &quot;#D85A30&quot;,
+               &quot;ZDV+ddI&quot; = &quot;#1D9E75&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#185FA5&quot;,
+               &quot;ddI&quot;     = &quot;#7C55A3&quot;),
+    name = &quot;治療組別&quot;
+  ) +
+  labs(
+    title   = &quot;圖5. 基線與第20 &#177; 5週 CD4 的關係&quot;,
+    x       = &quot;基線 CD4（cells/mm&#179;）&quot;,
+    y       = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 深色線為全體線性趨勢，灰帶為平均趨勢的 95% 信賴區間。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 整理表1：把四種治療組第20 &#177; 5週 CD4 的平均數、標準差、中位數與四分位數排成表格
+table1_data &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  summarise(
+    n      = n(),
+    Mean   = round(mean(cd420), 2),
+    SD     = round(sd(cd420), 2),
+    Median = round(median(cd420), 2),
+    Q1     = round(quantile(cd420, 0.25), 2),
+    Q3     = round(quantile(cd420, 0.75), 2),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  rename(治療組別 = trt)
+
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. 各治療組第20 &#177; 5週 CD4 描述統計&quot;
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;集中趨勢&quot;,
+    columns = c(Mean, Median)
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;四分位數&quot;,
+    columns = c(Q1, Q3)
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. 單位為 cells/mm&#179;。Q1、Q3 分別是第25及第75百分位。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -治療組別) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 治療組別) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_spanners()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 把做好的 5 張圖和表1 都印出來看
+print(figure1)
+print(figure2)
+print(figure3)
+print(figure4)
+print(figure5)
+print(table1)</code></pre></details><div class="figs"><figure><img src="https://williamchiu88.github.io/work1/results/W03/figure1.png" alt="圖1｜第20 ± 5週 CD4 直方圖" loading="lazy"><figcaption>圖 1　追蹤 CD4 直方圖：多數集中在中低數值，右側尾巴較長。</figcaption></figure><figure><img src="https://williamchiu88.github.io/work1/results/W03/figure2.png" alt="圖2｜各治療組第20 ± 5週 CD4 密度圖" loading="lazy"><figcaption>圖 2　各治療組密度圖：ZDV+ddI 組的曲線較偏向高值。</figcaption></figure></div><div class="figs"><figure><img src="https://williamchiu88.github.io/work1/results/W03/figure3.png" alt="圖3｜各治療組第20 ± 5週 CD4 盒鬚圖" loading="lazy"><figcaption>圖 3　各組追蹤 CD4 盒鬚圖與散點：ZDV+ddI 中位數最高，各組分布重疊。</figcaption></figure><figure><img src="https://williamchiu88.github.io/work1/results/W03/figure4.png" alt="圖4｜各治療組人數百分比長條圖" loading="lazy"><figcaption>圖 4　各治療組人數分布：四組人數相近，各占約四分之一。</figcaption></figure></div><figure><img src="https://williamchiu88.github.io/work1/results/W03/figure5.png" alt="圖5｜基線與第20 ± 5週 CD4 散點圖" loading="lazy"><figcaption>圖 5　基線與追蹤 CD4 散點圖：整體趨勢線往右上方延伸。</figcaption></figure><div class="tablewrap"><p class="small"><b>表 5　各治療組第 20 ± 5 週 CD4 描述統計</b>（<a href="https://williamchiu88.github.io/work1/results/W03/table1.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W03/table1.html" title="表 5　各治療組第 20 ± 5 週 CD4 描述統計" width="100%" height="275" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div><div class="note"><p><b>結果與解釋：</b>先看整體分布與分組人數，四種治療組（<code>trt</code>）的人數相當均勻，各占約 24.4% 到 26.2%（圖 4）。全體第 20 ± 5 週 CD4（<code>cd420</code>）大部分集中在 200 到 500 之間，右側拖了一條比較長的尾巴，代表有少數數值特別高的人，把平均數（371.3）稍微拉高於中位數（353）（圖 1）。從密度圖、盒鬚圖和表 5 可以初步看到，合併療法的 ZDV+ddI 組中位數最高（387），單用 ZDV 組中位數最低（330.5）；不過各組分布重疊不少，光看圖還不能確定是不是真的有顯著差異，後面會用統計檢定正式確認。</p><p>散點圖的點大致往右上方延伸（圖 5），代表治療前的基線 CD4（<code>cd40</code>）越高的人，第 20 ± 5 週的追蹤 CD4 通常也越高，兩者看起來有正向關係。這只是先用圖形觀察到的關聯趨勢，還不是因果結論；實際相關有多強、是不是顯著，會在 W05 用相關係數再算一次。</p></div><p class="source">原始成果：<a href="https://github.com/williamchiu88.github.io/work1/tree/main/results/W03">R 腳本、圖表與 CSV</a> · <a href="https://drjackchang.github.io/advstat/week03.html">W03 教材</a></p></section><section class="section" id="distribution"><h2>四、機率分布與相關分析｜W04–W05</h2><h3>W04｜平均數與 95% 信賴區間</h3><p><strong>為什麼要做？</strong>我想知道 <code>cd420</code>（第 20 ± 5 週 CD4 細胞數）實際分布長得像不像常態分布，也想知道全體與各治療組（<code>trt</code>）的平均數估計有多準確，所以先用密度直方圖疊加理論常態曲線看形狀，再用大樣本 t 信賴區間估計平均數的可能範圍。<b>特別提醒：</b>下方先放的是真正用 HIV 資料算出來的實測結果；至於老師課堂上的常態法則、t 分布與中央極限定理模擬，屬於「概念示範」，已收合放在最下面，不會和 HIV 實測混在一起。</p><details class="editor-code"><summary>W04｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt 和 Factor 轉換已在 W01 做完，這裡直接做分析
+
+# 【實測 HIV】畫圖1-1：追蹤 CD4 實際密度直方圖，疊上理論常態曲線作形狀比較
+mu &lt;- mean(hiv$cd420)
+sigma &lt;- sd(hiv$cd420)
+
+figure1_1 &lt;- ggplot(hiv, aes(x = cd420)) +
+  geom_histogram(aes(y = after_stat(density)), bins = 20,
+                 fill = &quot;#85B7EB&quot;, color = &quot;white&quot;) +
+  stat_function(fun = dnorm, args = list(mean = mu, sd = sigma),
+                color = &quot;#D85A30&quot;, linewidth = 1) +
+  labs(
+    title = &quot;圖1-1. 追蹤 CD4 實際分布與理論常態分布比較&quot;,
+    x = &quot;第 20 &#177; 5 週 CD4 細胞數（cells/mm&#179;）&quot;,
+    y = &quot;密度&quot;,
+    caption = &quot;註. 藍柱為實測值，橘紅線為依樣本平均與標準差繪製的常態曲線。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title = element_text(face = &quot;bold&quot;, size = 12),
+    plot.margin = margin(5.5, 14, 5.5, 5.5),
+    plot.caption = element_text(hjust = 0, size = 9, color = &quot;gray40&quot;)
+  )
+
+# 【實測 HIV】算出全體追蹤 CD4 的平均數、標準誤差、t 臨界值與 95% 信賴區間
+n    &lt;- nrow(hiv)
+xbar &lt;- mean(hiv$cd420)
+s    &lt;- sd(hiv$cd420)
+se   &lt;- s / sqrt(n)
+t_cv &lt;- qt(0.975, df = n - 1)
+
+ci_lower &lt;- xbar - t_cv * se
+ci_upper &lt;- xbar + t_cv * se
+
+cat(&quot;樣本平均數：&quot;, round(xbar, 2), &quot;cells/mm&#179;\n&quot;)
+cat(&quot;標準差（SD）：&quot;, round(s, 2), &quot;\n&quot;)
+cat(&quot;標準誤差（SE）：&quot;, round(se, 3), &quot;\n&quot;)
+cat(&quot;t 臨界值（df=&quot;, n-1, &quot;）：&quot;, round(t_cv, 3), &quot;\n&quot;)
+cat(&quot;95% CI：[&quot;, round(ci_lower, 2), &quot;,&quot;,
+    round(ci_upper, 2), &quot;]\n&quot;)
+
+# 【實測 HIV】表1：用 t.test() 分組算出四種治療組追蹤 CD4 的平均數與 95% 信賴區間
+table1_data &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  summarise(
+    n    = n(),
+    Mean = round(mean(cd420), 2),
+    SD   = round(sd(cd420), 2),
+    SE   = round(sd(cd420) / sqrt(n()), 3),
+    CI_L = round(t.test(cd420)$conf.int[1], 2),
+    CI_U = round(t.test(cd420)$conf.int[2], 2),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  mutate(`95% CI` = paste0(&quot;[&quot;, CI_L, &quot;, &quot;, CI_U, &quot;]&quot;)) |&gt;
+  select(trt, n, Mean, SD, SE, `95% CI`) |&gt;
+  rename(治療組別 = trt)
+
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. 各治療組別第20 &#177; 5週 CD4平均數與 95% 信賴區間&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. 單位：cells/mm&#179;。SE = 標準誤差；CI = 信賴區間。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -治療組別) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 治療組別) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 【實測 HIV】畫圖4：把四種治療組的平均數和 95% 信賴區間畫成點與誤差線圖
+figure4 &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  summarise(
+    mean = mean(cd420),
+    ci_l = t.test(cd420)$conf.int[1],
+    ci_u = t.test(cd420)$conf.int[2],
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  ggplot(aes(x = trt, y = mean, color = trt)) +
+  geom_point(size = 4) +
+  geom_errorbar(aes(ymin = ci_l, ymax = ci_u),
+                width = 0.15, linewidth = 0.8) +
+  scale_color_manual(
+    values = c(&quot;ZDV&quot; = &quot;#D85A30&quot;, &quot;ZDV+ddI&quot; = &quot;#1D9E75&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#185FA5&quot;, &quot;ddI&quot; = &quot;#7C55A3&quot;)
+  ) +
+  labs(
+    title   = &quot;圖4. 各治療組別第20 &#177; 5週 CD4平均數與 95% 信賴區間&quot;,
+    x       = &quot;治療組別&quot;,
+    y       = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 點 = 樣本平均數；誤差線 = 95% 信賴區間。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 【概念示範】圖1：借用 cd420 平均與標準差畫理論常態曲線與 68–95–99.7 區域（非實測分布）
+x_norm  &lt;- seq(mu - 4*sigma, mu + 4*sigma, length.out = 500)
+df_norm &lt;- data.frame(x = x_norm, y = dnorm(x_norm, mu, sigma))
+
+figure1 &lt;- ggplot(df_norm, aes(x, y)) +
+  geom_area(data = subset(df_norm, x &gt;= mu - 3*sigma &amp; x &lt;= mu + 3*sigma), fill = &quot;#CBE0F5&quot;, alpha = 0.6) +
+  geom_area(data = subset(df_norm, x &gt;= mu - 2*sigma &amp; x &lt;= mu + 2*sigma), fill = &quot;#85B7EB&quot;, alpha = 0.6) +
+  geom_area(data = subset(df_norm, x &gt;= mu - sigma   &amp; x &lt;= mu + sigma),   fill = &quot;#378ADD&quot;, alpha = 0.6) +
+  geom_line(linewidth = 1, color = &quot;#0C447C&quot;) +
+  geom_vline(xintercept = mu, linetype = &quot;dashed&quot;, color = &quot;#D85A30&quot;, linewidth = 0.8) +
+  annotate(&quot;text&quot;, x = mu, y = max(df_norm$y) * 1.05, label = paste0(&quot;μ = &quot;, round(mu, 2)), color = &quot;#D85A30&quot;, size = 3.5) +
+  annotate(&quot;text&quot;, x = mu, y = max(df_norm$y) * 0.55, label = &quot;68.3%&quot;, color = &quot;white&quot;, size = 3.5, fontface = &quot;bold&quot;) +
+  annotate(&quot;text&quot;, x = mu + 1.6*sigma, y = max(df_norm$y) * 0.2, label = &quot;95.4%&quot;, color = &quot;#185FA5&quot;, size = 3.2) +
+  annotate(&quot;text&quot;, x = mu + 2.6*sigma, y = max(df_norm$y) * 0.05, label = &quot;99.7%&quot;, color = &quot;#185FA5&quot;, size = 3.0) +
+  labs(title = &quot;圖1. 常態分布示意與 68–95–99.7 法則&quot;, x = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;, y = &quot;機率密度&quot;) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;)
+
+# 【概念示範】圖2：比較標準常態與自由度 5、30 的理論 t 分布（未使用 HIV 資料）
+x_t &lt;- seq(-4, 4, length.out = 500)
+df_t &lt;- bind_rows(
+  data.frame(x = x_t, y = dnorm(x_t), dist = &quot;標準常態 Z&quot;),
+  data.frame(x = x_t, y = dt(x_t, df = 5), dist = &quot;t 分布（df=5）&quot;),
+  data.frame(x = x_t, y = dt(x_t, df = 30), dist = &quot;t 分布（df=30）&quot;)
+)
+figure2 &lt;- ggplot(df_t, aes(x, y, color = dist, linetype = dist)) +
+  geom_line(linewidth = 0.9) +
+  labs(title = &quot;圖2. t 分布與標準常態分布的比較&quot;, x = &quot;標準化值&quot;, y = &quot;機率密度&quot;) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;)
+
+# 【模擬示範】圖3：從右偏指數分布模擬抽樣 1,000 次，示範中央極限定理（未使用 HIV 資料）
+set.seed(2025)
+simulate_clt &lt;- function(n_sample, n_sim = 1000) {
+  means &lt;- replicate(n_sim, mean(rexp(n_sample, rate = 0.1)))
+  data.frame(mean = means, n = paste0(&quot;n = &quot;, n_sample))
+}
+clt_df &lt;- bind_rows(simulate_clt(5), simulate_clt(10), simulate_clt(30), simulate_clt(100))
+clt_df$n &lt;- factor(clt_df$n, levels = c(&quot;n = 5&quot;,&quot;n = 10&quot;,&quot;n = 30&quot;,&quot;n = 100&quot;))
+figure3 &lt;- ggplot(clt_df, aes(x = mean)) +
+  geom_histogram(aes(y = after_stat(density)), bins = 40, fill = &quot;#85B7EB&quot;, color = &quot;white&quot;, alpha = 0.8) +
+  geom_density(color = &quot;#D85A30&quot;, linewidth = 0.8) +
+  facet_wrap(~ n, scales = &quot;free&quot;) +
+  labs(title = &quot;圖3. 中央極限定理示範&quot;, x = &quot;樣本平均數&quot;, y = &quot;密度&quot;) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;)
+
+# 把實測圖表印出來看（圖1～圖3 屬於統計概念與模擬示範）
+print(figure1_1)
+print(table1)
+print(figure4)
+print(figure1)
+print(figure2)
+print(figure3)</code></pre></details><div class="figs"><figure><img src="https://williamchiu88.github.io/work1/results/W04/figure1-1.png" alt="圖1-1｜追蹤 CD4 實際分布與理論常態分布比較" loading="lazy"><figcaption><b>【實測 HIV 資料】</b>圖 6　藍柱是實際追蹤 CD4 的密度，橘紅線是依實測平均與標準差畫的理論常態曲線（只做形狀比較）。</figcaption></figure><figure><img src="https://williamchiu88.github.io/work1/results/W04/figure4.png" alt="圖4｜各治療組平均 CD4 與 95% CI 點圖" loading="lazy"><figcaption><b>【實測 HIV 資料】</b>圖 7　四組追蹤 CD4 平均數與 95% 信賴區間。</figcaption></figure></div><div class="tablewrap"><p class="small"><b>【實測 HIV 資料】表 6　各治療組追蹤 CD4 平均數與 95% 信賴區間</b>（<a href="https://williamchiu88.github.io/work1/results/W04/table1.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W04/table1.html" title="【實測 HIV 資料】表 6　各治療組追蹤 CD4 平均數與 95% 信賴區間" width="100%" height="270" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div><div class="note"><p><b>結果與解釋（HIV 實測）：</b>左邊圖 6 可以看到，實際的追蹤 CD4 峰值比理論鐘形偏左、右邊尾巴較長，代表資料稍微右偏。不過因為全體有 2,139 人、每組都超過 500 人，依中央極限定理仍可以用人數夠多（可用平均數方法比較）建立 95% 信賴區間。全體追蹤 CD4 平均為 371.31（SE = 3.127，95% CI [365.17, 377.44]），範圍很窄，代表估計相當精確。</p><p>看右邊圖 7 和表 6，四組中 ZDV+ddI 平均最高（403.17），單用 ZDV 最低（336.14），ZDV+Zal 與 ddI 很接近（372.04 與 374.32）。誤差線只代表各組平均估計的不確定範圍，不能直接靠線段有無重疊判斷顯著差異；正式的組間比較會在後面的 t 檢定和 ANOVA 完成。</p></div><details class="editor-code"><summary>【統計概念示範，非 HIV 實測】常態分布、t 分布、中央極限定理模擬</summary><p><b>請勿將以下三張圖解讀為 HIV 受試者的研究結果：</b>補圖 A 只借用 <code>cd420</code> 的平均數與標準差畫出理論鐘形曲線；補圖 B 是純理論的標準常態與 t 分布比較；補圖 C 是電腦從右偏指數分布模擬抽樣 1,000 次，用來說明為什麼「原本資料偏斜，只要樣本夠大，樣本平均數仍會趨近常態」。</p><div class="figs"><figure><img src="https://williamchiu88.github.io/work1/results/W04/figure1.png" alt="圖1｜常態分布與 68–95–99.7 法則" loading="lazy"><figcaption><b>【概念示範】</b>補圖 A　理論常態分布與 68–95–99.7 法則。</figcaption></figure><figure><img src="https://williamchiu88.github.io/work1/results/W04/figure2.png" alt="圖2｜t 分布與標準常態分布" loading="lazy"><figcaption><b>【概念示範】</b>補圖 B　純理論 t 分布與標準常態比較（未使用 HIV 資料）。</figcaption></figure></div><figure><img src="https://williamchiu88.github.io/work1/results/W04/figure3.png" alt="圖3｜中央極限定理模擬" loading="lazy"><figcaption><b>【模擬示範】</b>補圖 C　指數分布重複抽樣模擬中央極限定理（未使用 HIV 資料）。</figcaption></figure></details><p class="source">原始成果：<a href="https://github.com/williamchiu88/work1/tree/main/results/W04">R 腳本、圖表與 CSV</a> · <a href="https://drjackchang.github.io/advstat/week04.html">W04 教材</a></p><h3>W05｜基線與追蹤 CD4 的相關分析</h3>
+<p><strong>為什麼要做？</strong>我想知道治療前的基線 CD4（<code>cd40</code>）越高的人，第 20 ± 5 週追蹤 CD4（<code>cd420</code>）是不是通常也越高。照老師 W05 教材流程，先檢查兩個變項是否接近常態（Shapiro–Wilk 檢定），發現兩者都明顯偏離常態（p &lt; .001），因此略過 Pearson 檢定，改用 Spearman 等級相關（<code>exact = FALSE</code> 處理同值），最後再把 CD8、年齡和體重一起放進相關矩陣熱圖做探索性比較。</p>
+<details class="editor-code"><summary>W05｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt、corrplot 和 Factor 轉換已在 W01 做完，這裡直接做相關分析
+# 畫圖1：基線與追蹤 CD4 的散點圖加上線性趨勢線，先目視看兩者關係
+figure1 &lt;- ggplot(hiv, aes(x = cd40, y = cd420)) +
+  geom_point(alpha = 0.5, color = &quot;#85B7EB&quot;, size = 2) +
+  geom_smooth(method = &quot;lm&quot;, se = TRUE,
+              color = &quot;#D85A30&quot;, linewidth = 0.9) +
+  labs(
+    title   = &quot;圖1. 基線 CD4與第20 &#177; 5週 CD4的散點圖&quot;,
+    x       = &quot;基線 CD4（cells/mm&#179;）&quot;,
+    y       = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 紅線 = 線性趨勢線（含 95% CI）。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 做 Shapiro-Wilk 常態性檢定，決定後面要用 Pearson 還是 Spearman
+sw_baseline &lt;- shapiro.test(hiv$cd40)
+sw_followup    &lt;- shapiro.test(hiv$cd420)
+
+table1_data &lt;- data.frame(
+  變項   = c(&quot;基線 CD4（cd40）&quot;,
+              &quot;第20 &#177; 5週 CD4（cd420）&quot;),
+  W      = c(round(sw_baseline$statistic, 3),
+              round(sw_followup$statistic, 3)),
+  p      = c(ifelse(sw_baseline$p.value &lt; .001, &quot;&lt; .001&quot;, round(sw_baseline$p.value, 3)),
+              ifelse(sw_followup$p.value &lt; .001, &quot;&lt; .001&quot;, round(sw_followup$p.value, 3))),
+  結論   = c(ifelse(sw_baseline$p.value &gt; .05,
+                    &quot;不拒絕常態假設&quot;, &quot;拒絕常態假設&quot;),
+              ifelse(sw_followup$p.value &gt; .05,
+                    &quot;不拒絕常態假設&quot;, &quot;拒絕常態假設&quot;))
+)
+
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. Shapiro-Wilk 常態性檢定結果&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. p &gt; .05 表示不拒絕常態假設。N = 2,139。&quot;
+  ) |&gt;
+  cols_label(
+    變項 = &quot;變項&quot;, W = &quot;W&quot;, p = &quot;p&quot;, 結論 = &quot;結論&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = c(W, p)) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = c(變項, 結論)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 只有兩個變項都符合常態才跑 Pearson，否則依教材略過
+pearson_ok &lt;- sw_baseline$p.value &gt; .05 &amp;&amp; sw_followup$p.value &gt; .05
+if (pearson_ok) {
+  print(cor.test(hiv$cd40, hiv$cd420, method = &quot;pearson&quot;))
+} else {
+  message(&quot;常態性條件不符，略過 Pearson 相關檢定。&quot;)
+}
+
+# 兩者都不符合常態，改做 Spearman 等級相關（exact = FALSE 處理重複值）
+sr &lt;- cor.test(hiv$cd40, hiv$cd420,
+               method = &quot;spearman&quot;, exact = FALSE)
+
+table3_data &lt;- data.frame(
+  變項組合 = &quot;基線 CD4 &#215; 第20 &#177; 5週 CD4&quot;,
+  方法     = &quot;Spearman&quot;,
+  rho      = round(sr$estimate, 3),
+  S        = round(sr$statistic, 1),
+  p        = ifelse(sr$p.value &lt; .001,
+                    &quot;&lt; .001&quot;,
+                    round(sr$p.value, 3)),
+  效果量   = case_when(
+    abs(sr$estimate) &gt;= .50 ~ &quot;大&quot;,
+    abs(sr$estimate) &gt;= .30 ~ &quot;中&quot;,
+    TRUE ~ &quot;小&quot;
+  )
+)
+
+table3 &lt;- table3_data |&gt;
+  gt() |&gt;
+  fmt_number(columns = S, decimals = 1, use_seps = FALSE) |&gt;
+  tab_header(
+    title = &quot;表3. 基線 CD4與第20 &#177; 5週 CD4的 Spearman 相關分析&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. N = 2,139。Spearman ρ 適用於非常態或次序資料。&quot;
+  ) |&gt;
+  cols_label(
+    變項組合 = &quot;變項組合&quot;, 方法 = &quot;方法&quot;,
+    rho = &quot;ρ&quot;, S = &quot;S&quot;, p = &quot;p&quot;, 效果量 = &quot;效果量&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(方法, rho, S, p, 效果量)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 變項組合) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 一次計算 CD4、CD8、年齡、體重的 Spearman 相關係數矩陣
+cor_vars &lt;- hiv |&gt;
+  select(cd40, cd420, cd80, cd820, age, wtkg)
+
+cor_mat &lt;- cor(cor_vars,
+               method = &quot;spearman&quot;,
+               use    = &quot;complete.obs&quot;)
+
+cor_df &lt;- as.data.frame(round(cor_mat, 2))
+cor_df &lt;- tibble::rownames_to_column(cor_df, &quot;變項&quot;)
+cor_df$變項 &lt;- c(&quot;1. 基線 CD4&quot;, &quot;2. 追蹤 CD4&quot;, &quot;3. 基線 CD8&quot;,
+                 &quot;4. 追蹤 CD8&quot;, &quot;5. 年齡&quot;, &quot;6. 體重&quot;)
+names(cor_df) &lt;- c(&quot;變項&quot;,&quot;1&quot;,&quot;2&quot;,&quot;3&quot;,&quot;4&quot;,&quot;5&quot;,&quot;6&quot;)
+
+table4 &lt;- cor_df |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表4. 主要研究變項相關矩陣&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. N = 2,139。表中數值為 Spearman 等級相關係數 ρ。&quot;,
+      &quot;|ρ| ≥ .50 為大效果；|ρ| ≥ .30 為中效果；&quot;,
+      &quot;|ρ| ≥ .10 為小效果（Cohen, 1988）。&quot;
+    )
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -變項) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 變項) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 用 corrplot 把相關矩陣畫成顏色熱圖，一眼看出誰和誰最相關
+dir.create(&quot;results/W05&quot;, recursive = TRUE, showWarnings = FALSE)
+png(&quot;results/W05/figure2.png&quot;, width = 7, height = 4.5, units = &quot;in&quot;,
+    res = 300, type = &quot;cairo&quot;, family = &quot;Microsoft JhengHei&quot;)
+rownames(cor_mat) &lt;- c(&quot;基線 CD4&quot;, &quot;追蹤 CD4&quot;, &quot;基線 CD8&quot;,
+                       &quot;追蹤 CD8&quot;, &quot;年齡&quot;, &quot;體重&quot;)
+colnames(cor_mat) &lt;- rownames(cor_mat)
+
+corrplot(cor_mat,
+         method      = &quot;color&quot;,
+         type        = &quot;upper&quot;,
+         order       = &quot;hclust&quot;,
+         addCoef.col = &quot;black&quot;,
+         tl.col      = &quot;black&quot;,
+         tl.cex      = 0.85,
+         tl.srt      = 45,
+         number.cex  = 0.75,
+         col         = colorRampPalette(
+           c(&quot;#D85A30&quot;,&quot;white&quot;,&quot;#185FA5&quot;))(200),
+         mar         = c(0.5, 0, 3.5, 0))
+title(&quot;圖2. 主要變項相關矩陣熱圖&quot;,
+      cex.main = 1.0, font.main = 2)
+invisible(dev.off())
+
+# 把做好的圖表印出來看（圖1 散點圖已在 W03 展示，精簡版重點放在檢定表與熱圖）
+print(table1)
+print(table3)
+print(table4)</code></pre></details>
+<div class="tablewrap"><p class="small"><b>表 7　Shapiro–Wilk 常態性檢定結果</b>（<a href="https://williamchiu88.github.io/work1/results/W05/table1.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W05/table1.html" title="表 7　Shapiro–Wilk 常態性檢定結果" width="100%" height="205" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 8　基線與追蹤 CD4 的 Spearman 相關分析</b>（<a href="https://williamchiu88.github.io/work1/results/W05/table3.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W05/table3.html" title="表 8　基線與追蹤 CD4 的 Spearman 相關分析" width="100%" height="190" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<figure><img src="https://williamchiu88.github.io/work1/results/W05/figure2.png" alt="圖2｜Spearman 相關矩陣熱圖" loading="lazy"><figcaption>圖 8　Spearman 相關矩陣熱圖（顏色越深代表相關越強；兩次 CD4 的散點圖已在 W03 圖 5 呈現，這裡不重複放）。</figcaption></figure>
+<div class="note"><p><b>結果與解釋：</b>常態性檢定（表 7）顯示兩個 CD4 變項都拒絕常態假設，所以依教材規則改用 Spearman。正式檢定結果為 ρ = 0.620（S = 619,815,275.3，p &lt; .001），依教材門檻（≥ .50）屬於大效果的正向關聯，代表原本免疫力較好的人，第 20 週通常也較高。</p><p>從熱圖（圖 8）還可以順便看到，兩次 CD8 之間的相關最高（ρ = 0.74），而年齡、體重與 CD4 的相關都很弱（約 −0.05 到 0.05）。提醒自己：相關係數高只表示數值傾向一起高或一起低，不能直接說成因果關係。</p></div>
+<p class="source">原始成果：<a href="https://github.com/williamchiu88/work1/tree/main/results/W05">R 腳本、圖表與 CSV</a> · <a href="https://williamchiu88.github.io/work1/results/W05/table4.html" target="_blank" rel="noopener">完整相關矩陣（原表）</a> · <a href="https://drjackchang.github.io/advstat/week05.html">W05 教材</a></p>
+</section><section class="section" id="comparison"><h2>五、群組差異與無母數檢定｜W06–W08</h2>
+<h3>W06｜獨立樣本及成對 t 檢定</h3>
+<p><strong>為什麼要做？</strong>這週回答兩個不同問題：第一，比較「僅 ZDV」與「其他療法」這兩批不同人的追蹤 CD4（<code>cd420</code>）差多少，因為是兩組獨立的人且人數、離散程度不同，選用較穩健的 Welch 獨立樣本 t 檢定（<code>var.equal = FALSE</code>）；第二，比較同一批人在基線（<code>cd40</code>）與第 20 ± 5 週（<code>cd420</code>）的改變，因為來自同一個人，所以用成對 t 檢定（<code>paired = TRUE</code>）。兩項檢定的常態性檢查皆未通過（p &lt; .001），但因各組超過 532 人、配對有 2,139 組，先以人數夠多（可用平均數方法比較）解讀平均差，並於 W08 用無母數檢定再複驗。</p>
+<details class="editor-code"><summary>W06｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt、effectsize 和 Factor 轉換已在 W01 做完，這裡直接做 t 檢定
+# 畫圖1：比較「僅 ZDV」與「其他療法」這兩類不同受試者的追蹤 CD4 盒鬚圖
+figure1 &lt;- ggplot(hiv, aes(x = treat, y = cd420,
+                fill = treat)) +
+  geom_boxplot(alpha = 0.6,
+               outlier.shape = 21,
+               outlier.fill  = &quot;white&quot;,
+               outlier.size  = 2) +
+  geom_jitter(width = 0.15, alpha = 0.3, size = 1.5) +
+  scale_fill_manual(
+    values = c(&quot;僅ZDV&quot; = &quot;#85B7EB&quot;, &quot;其他療法&quot; = &quot;#F5C4B3&quot;)
+  ) +
+  labs(
+    title   = &quot;圖1. 兩類治療第20 &#177; 5週 CD4比較&quot;,
+    x       = &quot;治療類型&quot;,
+    y       = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 中線 = 中位數；盒子範圍 = IQR。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 整理兩類治療組的追蹤 CD4 人數、平均數、標準差、中位數與四分位數
+table1_data &lt;- hiv |&gt;
+  group_by(treat) |&gt;
+  summarise(
+    n      = n(),
+    Mean   = round(mean(cd420), 2),
+    SD     = round(sd(cd420), 2),
+    Median = round(median(cd420), 2),
+    Q1     = round(quantile(cd420, 0.25), 2),
+    Q3     = round(quantile(cd420, 0.75), 2),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  rename(治療類型 = treat)
+
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. 兩類治療第20 &#177; 5週 CD4描述統計&quot;
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;集中趨勢&quot;,
+    columns = c(Mean, Median)
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;四分位數&quot;,
+    columns = c(Q1, Q3)
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. 單位：cells/mm&#179;。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -治療類型) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 治療類型) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_spanners()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 先用 Shapiro-Wilk 檢查兩類治療組的追蹤 CD4 有沒有符合常態
+sw_zdv &lt;- shapiro.test(hiv$cd420[hiv$treat == &quot;僅ZDV&quot;])
+sw_other &lt;- shapiro.test(hiv$cd420[hiv$treat == &quot;其他療法&quot;])
+
+table2_data &lt;- data.frame(
+  組別 = c(&quot;僅 ZDV&quot;, &quot;其他療法&quot;),
+  W    = c(round(sw_zdv$statistic, 3),
+            round(sw_other$statistic, 3)),
+  p    = c(ifelse(sw_zdv$p.value &lt; .001, &quot;&lt; .001&quot;, round(sw_zdv$p.value, 3)),
+            ifelse(sw_other$p.value &lt; .001, &quot;&lt; .001&quot;, round(sw_other$p.value, 3))),
+  結論 = c(ifelse(sw_zdv$p.value &gt; .05,
+                  &quot;不拒絕常態&quot;, &quot;拒絕常態&quot;),
+            ifelse(sw_other$p.value &gt; .05,
+                  &quot;不拒絕常態&quot;, &quot;拒絕常態&quot;))
+)
+
+table2 &lt;- table2_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表2. Shapiro-Wilk 常態性檢定&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. p &gt; .05 表示不拒絕常態假設。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = c(W, p)) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = c(組別, 結論)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 用 Welch 獨立樣本 t 檢定（var.equal = FALSE）比較兩組平均差，並算 Cohen&#39;s d
+t_ind &lt;- t.test(cd420 ~ treat,
+                data      = hiv,
+                var.equal = FALSE)
+
+d_ind &lt;- cohens_d(cd420 ~ treat, data = hiv)
+
+table3_data &lt;- data.frame(
+  比較組別  = &quot;僅 ZDV − 其他療法&quot;,
+  t         = round(t_ind$statistic, 3),
+  df        = round(t_ind$parameter, 1),
+  p         = ifelse(t_ind$p.value &lt; .001,
+                     &quot;&lt; .001&quot;,
+                     round(t_ind$p.value, 3)),
+  CI        = paste0(&quot;[&quot;,
+                round(t_ind$conf.int[1], 2), &quot;, &quot;,
+                round(t_ind$conf.int[2], 2), &quot;]&quot;),
+  d         = round(abs(d_ind$Cohens_d), 3),
+  效果量    = case_when(
+    abs(d_ind$Cohens_d) &gt;= .80 ~ &quot;大&quot;,
+    abs(d_ind$Cohens_d) &gt;= .50 ~ &quot;中&quot;,
+    abs(d_ind$Cohens_d) &gt;= .20 ~ &quot;小&quot;,
+    TRUE ~ &quot;低於小效果門檻&quot;
+  )
+)
+
+table3 &lt;- table3_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表3. 獨立樣本 t 檢定結果：兩類治療的追蹤 CD4 比較&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. 採用 Welch t 檢定（var.equal = FALSE）。&quot;,
+      &quot;CI = 平均數差值的 95% 信賴區間。&quot;,
+      &quot;d = Cohen&#39;s d 效果量。&quot;
+    )
+  ) |&gt;
+  cols_label(
+    比較組別 = &quot;比較組別&quot;, t = &quot;t&quot;, df = &quot;df&quot;,
+    p = &quot;p&quot;, CI = &quot;95% CI&quot;, d = &quot;d&quot;, 效果量 = &quot;效果量&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(t, df, p, CI, d, 效果量)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 比較組別) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 畫圖2：把同一個受試者的治療前後兩次 CD4 用線連起來，橘線是全體平均
+hiv_long &lt;- hiv |&gt;
+  mutate(id = row_number()) |&gt;
+  select(id, cd40, cd420) |&gt;
+  pivot_longer(c(cd40, cd420),
+               names_to  = &quot;time&quot;,
+               values_to = &quot;score&quot;) |&gt;
+  mutate(time = factor(time,
+                        levels = c(&quot;cd40&quot;, &quot;cd420&quot;),
+                        labels = c(&quot;基線&quot;, &quot;第20 &#177; 5週&quot;)))
+
+figure2 &lt;- ggplot(hiv_long, aes(x = time, y = score, group = id)) +
+  geom_line(alpha = 0.2, color = &quot;steelblue&quot;) +
+  geom_point(alpha = 0.3, size = 1.2) +
+  stat_summary(aes(group = 1),
+               fun = mean,
+               geom = &quot;line&quot;,
+               color = &quot;#D85A30&quot;,
+               linewidth = 1.3) +
+  stat_summary(aes(group = 1),
+               fun = mean,
+               geom = &quot;point&quot;,
+               color = &quot;#D85A30&quot;,
+               size  = 4) +
+  labs(
+    title   = &quot;圖2. 同一受試者的基線與第20 &#177; 5週 CD4&quot;,
+    x       = &quot;測量時間點&quot;,
+    y       = &quot;CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 藍線連接個別受試者的兩次測量，橘線連接兩次平均。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 整理治療前、第20 &#177; 5週與「追蹤減基線」差值的描述統計
+table4_data &lt;- data.frame(
+  時間點 = c(&quot;基線&quot;, &quot;第20 &#177; 5週&quot;, &quot;差值（後－前）&quot;),
+  n      = c(nrow(hiv), nrow(hiv), nrow(hiv)),
+  Mean   = c(round(mean(hiv$cd40), 2),
+              round(mean(hiv$cd420), 2),
+              round(mean(hiv$cd420 - hiv$cd40), 2)),
+  SD     = c(round(sd(hiv$cd40), 2),
+              round(sd(hiv$cd420), 2),
+              round(sd(hiv$cd420 - hiv$cd40), 2)),
+  Min    = c(round(min(hiv$cd40), 2),
+              round(min(hiv$cd420), 2),
+              round(min(hiv$cd420 - hiv$cd40), 2)),
+  Max    = c(round(max(hiv$cd40), 2),
+              round(max(hiv$cd420), 2),
+              round(max(hiv$cd420 - hiv$cd40), 2))
+)
+
+table4 &lt;- table4_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表4. 基線與第20 &#177; 5週 CD4 描述統計&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. 單位：cells/mm&#179;。差值 = 第20 &#177; 5週 CD4 − 基線 CD4。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -時間點) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 時間點) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_fill(color = &quot;#F0F5FA&quot;),
+    locations = cells_body(rows = 3)
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 檢查同一個人前後差值的常態性（確認配對完整無缺漏）
+# 確認基線與追蹤 CD4 都沒有缺失值
+sum(is.na(hiv$cd40))
+sum(is.na(hiv$cd420))
+sw_diff &lt;- shapiro.test(hiv$cd420 - hiv$cd40)
+print(sw_diff)
+
+# 用成對 t 檢定（paired = TRUE）檢驗同批人前後平均差，並算 Cohen&#39;s d
+t_pair &lt;- t.test(hiv$cd420, hiv$cd40,
+                 paired = TRUE)
+
+d_pair &lt;- cohens_d(hiv$cd420, hiv$cd40,
+                   paired = TRUE)
+
+table5_data &lt;- data.frame(
+  比較    = &quot;第20 &#177; 5週 vs 基線&quot;,
+  t       = round(t_pair$statistic, 3),
+  df      = t_pair$parameter,
+  p       = ifelse(t_pair$p.value &lt; .001,
+                   &quot;&lt; .001&quot;,
+                   round(t_pair$p.value, 3)),
+  差值均值 = round(t_pair$estimate, 2),
+  CI      = paste0(&quot;[&quot;,
+              round(t_pair$conf.int[1], 2), &quot;, &quot;,
+              round(t_pair$conf.int[2], 2), &quot;]&quot;),
+  d       = round(abs(d_pair$Cohens_d), 3),
+  效果量  = case_when(
+    abs(d_pair$Cohens_d) &gt;= .80 ~ &quot;大&quot;,
+    abs(d_pair$Cohens_d) &gt;= .50 ~ &quot;中&quot;,
+    abs(d_pair$Cohens_d) &gt;= .20 ~ &quot;小&quot;,
+    TRUE ~ &quot;低於小效果門檻&quot;
+  )
+)
+
+table5 &lt;- table5_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表5. 成對 t 檢定結果：第20 &#177; 5週與基線 CD4 比較&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. N = 2,139。差值均值 = 第20 &#177; 5週 − 基線平均差。&quot;,
+      &quot;CI = 差值的 95% 信賴區間。d = Cohen&#39;s d 效果量。&quot;
+    )
+  ) |&gt;
+  cols_label(
+    比較    = &quot;比較&quot;,
+    t       = &quot;t&quot;,
+    df      = &quot;df&quot;,
+    p       = &quot;p&quot;,
+    差值均值 = &quot;差值均值&quot;,
+    CI      = &quot;95% CI&quot;,
+    d       = &quot;d&quot;,
+    效果量  = &quot;效果量&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(t, df, p, 差值均值, CI, d, 效果量)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 比較) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 把做好的圖表印出來看
+print(figure1)
+print(table1)
+print(table2)
+print(table3)
+print(figure2)
+print(table4)
+print(table5)</code></pre></details>
+<div class="figs"><figure><img src="https://williamchiu88.github.io/work1/results/W06/figure1.png" alt="圖1｜獨立樣本｜兩類治療的追蹤 CD4 盒鬚圖" loading="lazy"><figcaption>圖 9　兩類治療的追蹤 CD4 盒鬚圖（獨立樣本比較）。</figcaption></figure><figure><img src="https://williamchiu88.github.io/work1/results/W06/figure2.png" alt="圖2｜成對樣本｜同一受試者的兩次 CD4 量測" loading="lazy"><figcaption>圖 10　同一受試者基線與追蹤 CD4 連線圖，橘線代表整體平均（成對比較）。</figcaption></figure></div>
+<div class="tablewrap"><p class="small"><b>表 9　Welch 獨立樣本 t 檢定結果</b>（<a href="https://williamchiu88.github.io/work1/results/W06/table3.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W06/table3.html" title="表 9　Welch 獨立樣本 t 檢定結果" width="100%" height="195" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 10　成對 t 檢定結果</b>（<a href="https://williamchiu88.github.io/work1/results/W06/table5.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W06/table5.html" title="表 10　成對 t 檢定結果" width="100%" height="195" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="note"><p><b>結果與解釋：</b>獨立樣本比較顯示，「僅 ZDV」組的追蹤 CD4 平均比「其他療法」合組低了 46.81 cells/mm³（95% CI [−60.08, −33.54]，p &lt; .001），效果量 |d| = 0.327（屬於小效果）。不過這裡把另外三種療法合併了，下一節 W07 會把四組拆開來看。</p><p>成對比較則顯示，全體第 20 ± 5 週比基線平均增加 20.81 cells/mm³（95% CI [15.62, 25.99]，p &lt; .001），但效果量 d = 0.170 <b>低於教材 0.20 的小效果門檻</b>；圖 10 的個人藍線也有升有降。這代表樣本數很大時小差距也會顯著，但統計顯著不等於效果很大，也不是每個人都變好。</p></div>
+<p class="source">原始成果：<a href="https://github.com/williamchiu88/work1/tree/main/results/W06">R 腳本、圖表與 CSV</a> · <a href="https://williamchiu88.github.io/work1/results/W06/table1.html" target="_blank" rel="noopener">表1 描述統計</a> · <a href="https://williamchiu88.github.io/work1/results/W06/table2.html" target="_blank" rel="noopener">表2 常態性檢定</a> · <a href="https://williamchiu88.github.io/work1/results/W06/table4.html" target="_blank" rel="noopener">表4 配對摘要</a> · <a href="https://drjackchang.github.io/advstat/week06.html">W06 教材</a></p><h3>W07｜四種治療組的 CD4 變化量比較</h3>
+<p><strong>為什麼要做？</strong>W06 把其他療法合併成一組，但我想進一步比較四種治療組（<code>trt</code>）各自的 CD4 前後變化量（追蹤減基線）是不是相同。分析前先做 Levene 檢定檢查四組離散程度是否相近，結果 p &lt; .001（方差不同質），所以照老師 W07 教材的方差不同質支線改採 <b>Welch ANOVA</b> 與 <b>Games–Howell</b> 事後比較；另照教材用組間平方和 ÷ 總平方和計算描述性 η²，了解組別差異占整體樣本變異的比例。</p>
+<details class="editor-code"><summary>W07｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt、effectsize、car、rstatix 和 Factor 轉換已在 W01 做完，這裡直接做 ANOVA
+# 先算出每個人的 CD4 變化量（追蹤減基線），再畫四種治療組的盒鬚圖
+hiv$delta_cd4 &lt;- hiv$cd420 - hiv$cd40
+
+figure1 &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  mutate(mean_rt = mean(delta_cd4)) |&gt;
+  ggplot(aes(x = trt, y = delta_cd4, fill = trt)) +
+  geom_boxplot(alpha = 0.6,
+               outlier.shape = 21,
+               outlier.fill  = &quot;white&quot;,
+               outlier.size  = 2) +
+  geom_jitter(width = 0.15, alpha = 0.25, size = 1.2) +
+  stat_summary(fun = mean, geom = &quot;point&quot;,
+               shape = 23, size = 3,
+               fill = &quot;white&quot;, color = &quot;black&quot;) +
+  scale_fill_manual(
+    values = c(&quot;ZDV&quot; = &quot;#F5C4B3&quot;, &quot;ZDV+ddI&quot; = &quot;#9FE1CB&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#85B7EB&quot;, &quot;ddI&quot; = &quot;#C6B7E6&quot;)
+  ) +
+  labs(
+    title   = &quot;圖1. 各治療組別CD4 變化量分布&quot;,
+    x       = &quot;治療組別&quot;,
+    y       = &quot;CD4 變化量（cells/mm&#179;）&quot;,
+    caption = &quot;註. 中線 = 中位數；菱形 = 平均數；盒子範圍 = IQR。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 整理四種治療組 CD4 變化量的人數、平均數、標準差、中位數與四分位數
+table1_data &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  summarise(
+    n      = n(),
+    Mean   = round(mean(delta_cd4), 2),
+    SD     = round(sd(delta_cd4), 2),
+    Median = round(median(delta_cd4), 2),
+    Q1     = round(quantile(delta_cd4, 0.25), 2),
+    Q3     = round(quantile(delta_cd4, 0.75), 2),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  rename(治療組別 = trt)
+
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. 各治療組別CD4 變化量描述統計&quot;
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;集中趨勢&quot;,
+    columns = c(Mean, Median)
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;四分位數&quot;,
+    columns = c(Q1, Q3)
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. 單位：cells/mm&#179;。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -治療組別) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 治療組別) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_spanners()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 逐組做 Shapiro-Wilk 檢定，檢查變化量分布有沒有符合常態
+# 常態性
+sw_results &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  summarise(
+    W = round(shapiro.test(delta_cd4)$statistic, 3),
+    p = ifelse(shapiro.test(delta_cd4)$p.value &lt; .001, &quot;&lt; .001&quot;,
+               round(shapiro.test(delta_cd4)$p.value, 3)),
+    結論 = ifelse(shapiro.test(delta_cd4)$p.value &gt; .05,
+                  &quot;不拒絕常態&quot;, &quot;拒絕常態&quot;),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  rename(組別 = trt)
+
+table2 &lt;- sw_results |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表2. 各組 Shapiro-Wilk 常態性檢定&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. p &gt; .05 表示不拒絕常態假設。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = c(W, p)) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = c(組別, 結論)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 用 Levene 檢定檢查四組的離散程度（變異數）是否相近，決定走哪一條 ANOVA 支線
+levene_result &lt;- leveneTest(delta_cd4 ~ trt, data = hiv)
+lev_p &lt;- levene_result[1, &quot;Pr(&gt;F)&quot;]
+
+table3_data &lt;- data.frame(
+  檢定 = &quot;Levene&quot;,
+  F值 = round(levene_result[1, &quot;F value&quot;], 3),
+  df1 = levene_result$Df[1],
+  df2 = levene_result$Df[2],
+  p = ifelse(lev_p &lt; .001, &quot;&lt; .001&quot;, round(lev_p, 3)),
+  結論 = ifelse(lev_p &gt; .05, &quot;未拒絕方差同質假設&quot;, &quot;方差不同質（採 Welch ANOVA）&quot;)
+)
+
+table3 &lt;- table3_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表3. Levene 方差同質性檢定&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. p &gt; .05 表示未拒絕方差同質的假設。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(F值, df1, df2, p)) |&gt;
+  cols_align(align = &quot;left&quot;,
+             columns = c(檢定, 結論)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# Levene 顯著代表離散程度不同，依教材改採 Welch ANOVA（var.equal = FALSE）
+welch_result &lt;- oneway.test(delta_cd4 ~ trt, data = hiv, var.equal = FALSE)
+
+# 依教材用 aov() 的組間平方和 &#247; 總平方和，補算描述性效果量 η&#178;（樣本參考）
+aov_result  &lt;- aov(delta_cd4 ~ trt, data = hiv)
+aov_summary &lt;- summary(aov_result)
+
+ss_between &lt;- aov_summary[[1]]$`Sum Sq`[1]
+ss_within  &lt;- aov_summary[[1]]$`Sum Sq`[2]
+ss_total   &lt;- ss_between + ss_within
+eta2 &lt;- ss_between / ss_total
+
+table4_data &lt;- data.frame(
+  方法 = &quot;Welch ANOVA&quot;,
+  F = round(welch_result$statistic, 3),
+  df1 = unname(welch_result$parameter[1]),
+  df2 = round(welch_result$parameter[2], 2),
+  eta2 = round(eta2, 3),
+  p = ifelse(welch_result$p.value &lt; .001, &quot;&lt; .001&quot;, round(welch_result$p.value, 3))
+)
+
+table4 &lt;- table4_data |&gt;
+  gt() |&gt;
+  tab_header(title = &quot;表4. Welch 單因子 ANOVA&quot;) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. F 與自由度來自 Welch ANOVA；&quot;,
+      &quot;η&#178; = 組間平方和／總平方和，另作樣本的描述性效果量。&quot;
+    )
+  ) |&gt;
+  cols_label(eta2 = &quot;η&#178;&quot;) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 既然整體顯著且變異數不齊，用 Games-Howell 做四組兩兩事後比較
+gh_result &lt;- hiv |&gt; games_howell_test(delta_cd4 ~ trt)
+
+table5_data &lt;- gh_result |&gt;
+  transmute(
+    比較組合 = paste(group2, &quot;−&quot;, group1),
+    diff = round(estimate, 2),
+    CI = paste0(&quot;[&quot;, round(conf.low, 2), &quot;, &quot;, round(conf.high, 2), &quot;]&quot;),
+    `p adj` = ifelse(p.adj &lt; .001, &quot;&lt; .001&quot;, round(p.adj, 3)),
+    顯著 = ifelse(p.adj &lt; .05, &quot;✓&quot;, &quot;&quot;)
+  )
+
+table5 &lt;- table5_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表5. Games–Howell 事後比較結果&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. diff = 平均數差值；CI = 95% 信賴區間；&quot;,
+      &quot;p adj = Games–Howell 校正後 p 值。✓ = p &lt; .05。&quot;
+    )
+  ) |&gt;
+  cols_label(
+    比較組合 = &quot;比較組合&quot;,
+    diff     = &quot;平均差（cells/mm&#179;）&quot;,
+    CI       = &quot;95% CI&quot;,
+    `p adj`  = &quot;p（校正後）&quot;,
+    顯著     = &quot;顯著&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(diff, CI, `p adj`, 顯著)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 比較組合) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 畫圖2：四組 CD4 平均變化量與 95% 信賴區間的點與誤差線圖
+figure2 &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  summarise(
+    mean = mean(delta_cd4),
+    ci_l = t.test(delta_cd4)$conf.int[1],
+    ci_u = t.test(delta_cd4)$conf.int[2],
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  ggplot(aes(x = trt, y = mean, color = trt)) +
+  geom_point(size = 4) +
+  geom_errorbar(aes(ymin = ci_l, ymax = ci_u),
+                width = 0.15, linewidth = 0.8) +
+  scale_color_manual(
+    values = c(&quot;ZDV&quot; = &quot;#D85A30&quot;, &quot;ZDV+ddI&quot; = &quot;#1D9E75&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#185FA5&quot;, &quot;ddI&quot; = &quot;#7C55A3&quot;)
+  ) +
+  labs(
+    title   = &quot;圖2. 各組 CD4 變化量平均數與 95% CI&quot;,
+    x       = &quot;治療組別&quot;,
+    y       = &quot;CD4 變化量（cells/mm&#179;）&quot;,
+    caption = &quot;註. 誤差線為各組平均的 95% CI；成對比較見表5。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 把做好的圖表印出來看
+print(figure1)
+print(table1)
+print(table2)
+print(table3)
+print(table4)
+print(table5)
+print(figure2)</code></pre></details>
+<div class="tablewrap"><p class="small"><b>表 11　Levene 方差同質性檢定</b>（<a href="https://williamchiu88.github.io/work1/results/W07/table3.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W07/table3.html" title="表 11　Levene 方差同質性檢定" width="100%" height="190" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<figure><img src="https://williamchiu88.github.io/work1/results/W07/figure2.png" alt="圖2｜各組平均變化量與 95% CI" loading="lazy"><figcaption>圖 11　四種治療組 CD4 平均變化量與 95% 信賴區間（各組變化量盒鬚圖將於完整版 W07/W08 保留，此處集中呈現平均變化量與信賴區間）。</figcaption></figure>
+<div class="tablewrap"><p class="small"><b>表 12　各治療組 CD4 變化量描述統計</b>（<a href="https://williamchiu88.github.io/work1/results/W07/table1.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W07/table1.html" title="表 12　各治療組 CD4 變化量描述統計" width="100%" height="280" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 13　Welch 單因子 ANOVA 與描述性 η²</b>（<a href="https://williamchiu88.github.io/work1/results/W07/table4.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W07/table4.html" title="表 13　Welch 單因子 ANOVA 與描述性 η²" width="100%" height="195" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 14　Games–Howell 事後比較結果</b>（<a href="https://williamchiu88.github.io/work1/results/W07/table5.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W07/table5.html" title="表 14　Games–Howell 事後比較結果" width="100%" height="315" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="note"><p><b>結果與解釋：</b>Welch ANOVA 顯示四組的平均變化量至少有一組顯著不同（F(3, 1176.56) = 31.834，p &lt; .001），描述性 η² = 0.043，表示組別差異約占整體樣本變異的 4.3%（還有很多個別差異）。從平均變化量來看，ZDV+ddI 增加最多（+54.45），其次是 ddI（+26.86）與 ZDV+Zal（+19.26），單用 ZDV 則是唯一平均下降的組別（−17.07）。</p><p>看 Games–Howell 兩兩比較（表 14），6 種組合裡有 5 組達顯著（校正後 p ≤ .003，表上打勾 ✓）：ZDV+ddI 平均變化顯著高於其他三組（比單用 ZDV 多 71.51），而單用 ZDV 顯著低於其他三組；只有 <b>ddI 與 ZDV+Zal 之間沒有達顯著</b>（平均差 7.59，校正後 p = 0.688），提醒自己未達顯著只代表這次沒偵測到明顯差異，不能直接說兩組完全相同。</p></div>
+<p class="source">原始成果：<a href="https://github.com/williamchiu88/work1/tree/main/results/W07">R 腳本、圖表與 CSV</a> · <a href="https://williamchiu88.github.io/work1/results/W07/table2.html" target="_blank" rel="noopener">表2 各組常態性檢定</a> · <a href="https://drjackchang.github.io/advstat/week07.html">W07 教材</a></p><h3>W08｜以無母數檢定補充群組差異</h3>
+<p><strong>為什麼要做？</strong>因為 CD4 數值偏右且有少數特別高的極端值，我想確認：如果改用比較不受極端值影響的無母數方法（Mann–Whitney U、Wilcoxon 符號秩、Kruskal–Wallis 與 Dunn–Bonferroni 事後比較），把 W06 和 W07 的三項比較再做一次，結論是不是一樣？這份整理版不重複放與 W06、W07 相同的盒鬚圖，只保留新出現的「共用分箱兩時點直方圖」（圖 12）與四張 R <code>gt</code> 檢定表。</p>
+<details class="editor-code"><summary>W08｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt、rstatix 和 Factor 轉換已在 W01 做完，這裡直接做無母數檢定
+# 畫圖1：兩類治療追蹤 CD4 盒鬚圖（對應 W06 獨立樣本比較）
+figure1 &lt;- ggplot(hiv, aes(x = treat, y = cd420,
+                fill = treat)) +
+  geom_boxplot(alpha = 0.6,
+               outlier.shape = 21,
+               outlier.fill  = &quot;white&quot;) +
+  geom_jitter(width = 0.15, alpha = 0.3, size = 1.5) +
+  scale_fill_manual(
+    values = c(&quot;僅ZDV&quot; = &quot;#85B7EB&quot;, &quot;其他療法&quot; = &quot;#F5C4B3&quot;)
+  ) +
+  labs(
+    title   = &quot;圖1. 兩類治療追蹤 CD4 比較&quot;,
+    x       = &quot;治療類型&quot;,
+    y       = &quot;追蹤 CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 中線 = 中位數；盒子範圍 = IQR。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 偏態資料優先看中位數與四分位距（IQR），同時列出平均數與標準差供參考
+table1_data &lt;- hiv |&gt;
+  group_by(treat) |&gt;
+  summarise(
+    n      = n(),
+    Median = round(median(cd420), 2),
+    Q1     = round(quantile(cd420, 0.25), 2),
+    Q3     = round(quantile(cd420, 0.75), 2),
+    Mean   = round(mean(cd420), 2),
+    SD     = round(sd(cd420), 2),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  rename(治療類型 = treat)
+
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. 兩類治療追蹤 CD4 描述統計&quot;
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;主要指標&quot;,
+    columns = c(Median, Q1, Q3)
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;參考指標&quot;,
+    columns = c(Mean, SD)
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+       &quot;註. 單位：cells/mm&#179;。&quot;,
+      &quot;偏態資料以中位數（IQR）為主要報告指標。&quot;
+    )
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -治療類型) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 治療類型) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_spanners()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 用 Mann-Whitney U 檢定比較兩類治療（exact = FALSE, correct = TRUE 處理重複值）
+mw_result &lt;- wilcox.test(cd420 ~ treat,
+                          data    = hiv,
+                          exact   = FALSE,
+                          correct = TRUE)
+
+# 依教材用雙尾 p 值反推 Z，再算效果量 r = |Z| / √N（注意 Z 正負號不代表差異方向）
+z_val &lt;- qnorm(mw_result$p.value / 2)
+r_val &lt;- abs(z_val) / sqrt(nrow(hiv))
+
+table2_data &lt;- data.frame(
+  比較     = &quot;僅 ZDV vs 其他療法&quot;,
+  W        = round(mw_result$statistic, 1),
+  Z        = round(z_val, 3),
+  p        = ifelse(mw_result$p.value &lt; .001,
+                    &quot;&lt; .001&quot;,
+                    round(mw_result$p.value, 3)),
+  r        = round(r_val, 3),
+  效果量   = case_when(
+    r_val &gt;= .50 ~ &quot;大&quot;,
+    r_val &gt;= .30 ~ &quot;中&quot;,
+    TRUE ~ &quot;小&quot;
+  )
+)
+
+table2 &lt;- table2_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表2. Mann-Whitney U 檢定結果：兩類治療追蹤 CD4比較&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. W = Wilcoxon 統計量（即 Mann-Whitney U）；&quot;,
+      &quot;r = |Z| / √N；依教材由雙尾 p 值反推 Z，符號不表示差異方向。N = 2,139。&quot;
+    )
+  ) |&gt;
+  cols_label(
+    比較 = &quot;比較&quot;, W = &quot;W&quot;, Z = &quot;Z&quot;,
+    p = &quot;p&quot;, r = &quot;r&quot;, 效果量 = &quot;效果量&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(W, Z, p, r, 效果量)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 比較) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 畫圖2：用相同分箱把基線與第20 &#177; 5週 CD4 並排畫在一起，看兩時點分布有沒有位移
+figure2 &lt;- data.frame(
+  pre  = hiv$cd40,
+  post = hiv$cd420
+) |&gt;
+  pivot_longer(everything(),
+               names_to  = &quot;time&quot;,
+               values_to = &quot;score&quot;) |&gt;
+  mutate(time = factor(time,
+                        levels = c(&quot;pre&quot;, &quot;post&quot;),
+                        labels = c(&quot;基線&quot;, &quot;第20 &#177; 5週&quot;))) |&gt;
+  ggplot(aes(x = score, fill = time)) +
+  geom_histogram(binwidth = 50, boundary = 0, position = &quot;dodge&quot;, alpha = 0.8) +
+  scale_fill_manual(
+    values = c(&quot;基線&quot; = &quot;#85B7EB&quot;,
+               &quot;第20 &#177; 5週&quot; = &quot;#F5C4B3&quot;),
+    name = &quot;時間點&quot;
+  ) +
+  labs(
+    title   = &quot;圖2. 兩時點 CD4 分布&quot;,
+    x       = &quot;CD4（cells/mm&#179;）&quot;,
+    y       = &quot;人數（n）&quot;,
+    caption = &quot;註. 各柱以相同 50 cells/mm&#179; 分箱。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 檢查配對差值的分位數，確認分布是否大致對稱
+pair_diff &lt;- hiv$cd420 - hiv$cd40
+pair_quantiles &lt;- quantile(pair_diff, c(.05, .25, .50, .75, .95))
+print(pair_quantiles)
+
+# 用 Wilcoxon 符號秩檢定比較同一批人前後 CD4，分母使用完整配對數 N = 2,139
+wx_result &lt;- wilcox.test(hiv$cd420, hiv$cd40,
+                          paired  = TRUE,
+                          exact   = FALSE,
+                          correct = TRUE)
+
+z_wx  &lt;- qnorm(wx_result$p.value / 2)
+r_wx  &lt;- abs(z_wx) / sqrt(nrow(hiv))
+
+table3_data &lt;- data.frame(
+  比較     = &quot;第20 &#177; 5週 vs 基線&quot;,
+  V        = round(wx_result$statistic, 1),
+  Z        = round(z_wx, 3),
+  p        = ifelse(wx_result$p.value &lt; .001,
+                    &quot;&lt; .001&quot;,
+                    round(wx_result$p.value, 3)),
+  r        = round(r_wx, 3),
+  效果量   = case_when(
+    r_wx &gt;= .50 ~ &quot;大&quot;,
+    r_wx &gt;= .30 ~ &quot;中&quot;,
+    TRUE ~ &quot;小&quot;
+  )
+)
+
+table3 &lt;- table3_data |&gt;
+  gt() |&gt;
+  fmt_number(columns = V, decimals = 1, use_seps = FALSE) |&gt;
+  tab_header(
+    title = &quot;表3. Wilcoxon Signed-Rank 檢定結果：追蹤與基線 CD4 比較&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. V = Wilcoxon Signed-Rank 統計量；&quot;,
+      &quot;r = |Z| / √N；N 為完整配對數 2,139，沿用教材。Z 的符號不表示差異方向。&quot;
+    )
+  ) |&gt;
+  cols_label(
+    比較 = &quot;比較&quot;, V = &quot;V&quot;, Z = &quot;Z&quot;,
+    p = &quot;p&quot;, r = &quot;r&quot;, 效果量 = &quot;效果量&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(V, Z, p, r, 效果量)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 比較) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 畫圖3：四種治療組 CD4 變化量盒鬚圖（對應 W07 多組比較）
+hiv$delta_cd4 &lt;- pair_diff
+
+figure3 &lt;- ggplot(hiv, aes(x = trt, y = delta_cd4,
+                fill = trt)) +
+  geom_boxplot(alpha = 0.6,
+               outlier.shape = 21,
+               outlier.fill  = &quot;white&quot;) +
+  geom_jitter(width = 0.15, alpha = 0.25, size = 1.2) +
+  scale_fill_manual(
+    values = c(&quot;ZDV&quot; = &quot;#F5C4B3&quot;, &quot;ZDV+ddI&quot; = &quot;#9FE1CB&quot;,
+               &quot;ZDV+Zal&quot; = &quot;#85B7EB&quot;, &quot;ddI&quot; = &quot;#C6B7E6&quot;)
+  ) +
+  labs(
+    title   = &quot;圖3. 各治療組別CD4 變化量分布&quot;,
+    x       = &quot;治療組別&quot;,
+    y       = &quot;CD4 變化量（cells/mm&#179;）&quot;,
+    caption = &quot;註. 中線 = 中位數；盒子範圍 = IQR。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 整理四種治療組變化量的中位數、Q1、Q3 與平均數、標準差
+table4_data &lt;- hiv |&gt;
+  group_by(trt) |&gt;
+  summarise(
+    n         = n(),
+    Median    = round(median(delta_cd4), 2),
+    Q1        = round(quantile(delta_cd4, 0.25), 2),
+    Q3        = round(quantile(delta_cd4, 0.75), 2),
+    Mean      = round(mean(delta_cd4), 2),
+    SD        = round(sd(delta_cd4), 2),
+    .groups   = &quot;drop&quot;
+  ) |&gt;
+  rename(治療組別 = trt)
+
+table4 &lt;- table4_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表4. 各治療組別CD4 變化量描述統計&quot;
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;主要指標&quot;,
+    columns = c(Median, Q1, Q3)
+  ) |&gt;
+  tab_spanner(
+    label   = &quot;參考指標&quot;,
+    columns = c(Mean, SD)
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. 差值為追蹤減基線，單位 cells/mm&#179;。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = -治療組別) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 治療組別) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_spanners()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 用 Kruskal-Wallis 檢定一次比較四組變化量的秩次分布，並用教材公式算 ε&#178;
+kw_result &lt;- kruskal.test(delta_cd4 ~ trt, data = hiv)
+
+# 依教材公式計算 Kruskal-Wallis 效果量 ε&#178; = (H - k + 1) / (n - k)
+n   &lt;- nrow(hiv)
+k   &lt;- length(levels(hiv$trt))
+eps2 &lt;- (kw_result$statistic - k + 1) / (n - k)
+
+table5_data &lt;- data.frame(
+  H        = round(kw_result$statistic, 3),
+  df       = kw_result$parameter,
+  p        = ifelse(kw_result$p.value &lt; .001,
+                    &quot;&lt; .001&quot;,
+                    round(kw_result$p.value, 3)),
+  epsilon2 = round(eps2, 3),
+  效果量   = case_when(
+    eps2 &gt;= .14 ~ &quot;大&quot;,
+    eps2 &gt;= .06 ~ &quot;中&quot;,
+    TRUE ~ &quot;小&quot;
+  )
+)
+
+table5 &lt;- table5_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表5. Kruskal-Wallis 檢定結果：各治療組別CD4 變化量比較&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. H = Kruskal-Wallis 統計量（近似 χ&#178;）；&quot;,
+      &quot;ε&#178; = Epsilon-squared 效果量。N = 2,139。&quot;
+    )
+  ) |&gt;
+  cols_label(
+    H = &quot;H&quot;, df = &quot;df&quot;, p = &quot;p&quot;,
+    epsilon2 = &quot;ε&#178;&quot;, 效果量 = &quot;效果量&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = everything()) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 整體顯著後，用 Dunn&#39;s Test 搭配 Bonferroni 校正做四組兩兩事後比較
+dunn_result &lt;- hiv |&gt;
+  dunn_test(delta_cd4 ~ trt,
+            p.adjust.method = &quot;bonferroni&quot;)
+
+table6_data &lt;- dunn_result |&gt;
+  select(group1, group2, statistic, p.adj, p.adj.signif) |&gt;
+  mutate(
+    statistic = round(statistic, 3),
+    p.adj     = ifelse(p.adj &lt; .001, &quot;&lt; .001&quot;,
+                       round(p.adj, 3))
+  )
+
+table6 &lt;- table6_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表6. Dunn&#39;s Test 事後比較（Bonferroni 校正）&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. p.adj = Bonferroni 校正後 p 值；&quot;,
+      &quot;p.adj.signif：ns = 不顯著，* p &lt; .05，&quot;,
+      &quot;** p &lt; .01，*** p &lt; .001。&quot;
+    )
+  ) |&gt;
+  cols_label(
+    group1       = &quot;組別1&quot;,
+    group2       = &quot;組別2&quot;,
+    statistic    = &quot;Z 統計量&quot;,
+    p.adj        = &quot;p（校正後）&quot;,
+    p.adj.signif = &quot;顯著性&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(statistic, p.adj, p.adj.signif)) |&gt;
+  cols_align(align = &quot;left&quot;,
+             columns = c(group1, group2)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 把做好的圖表印出來看
+print(figure1)
+print(table1)
+print(table2)
+print(figure2)
+print(table3)
+print(figure3)
+print(table4)
+print(table5)
+print(table6)</code></pre></details>
+<figure><img src="https://williamchiu88.github.io/work1/results/W08/figure2.png" alt="圖2｜兩時點 CD4 分布" loading="lazy"><figcaption>圖 12　共用 50 cells/mm³ 分箱的基線與第 20 ± 5 週 CD4 直方圖。</figcaption></figure>
+<div class="tablewrap"><p class="small"><b>表 15　Mann–Whitney U 檢定結果（兩類治療）</b>（<a href="https://williamchiu88.github.io/work1/results/W08/table2.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W08/table2.html" title="表 15　Mann–Whitney U 檢定結果（兩類治療）" width="100%" height="200" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 16　Wilcoxon 符號秩檢定結果（前後 CD4）</b>（<a href="https://williamchiu88.github.io/work1/results/W08/table3.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W08/table3.html" title="表 16　Wilcoxon 符號秩檢定結果（前後 CD4）" width="100%" height="200" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 17　Kruskal–Wallis 檢定結果（四組變化量）</b>（<a href="https://williamchiu88.github.io/work1/results/W08/table5.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W08/table5.html" title="表 17　Kruskal–Wallis 檢定結果（四組變化量）" width="100%" height="195" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 18　Dunn's Test 事後比較（Bonferroni 校正）</b>（<a href="https://williamchiu88.github.io/work1/results/W08/table6.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W08/table6.html" title="表 18　Dunn's Test 事後比較（Bonferroni 校正）" width="100%" height="315" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="note"><p><b>結果與解釋：</b>三項無母數檢定的 p 值都小於 .001，效果量皆屬小效果：兩類治療 Mann–Whitney U 為 W = 353,110（r = 0.130），前後配對 Wilcoxon 符號秩為 V = 1,325,096.5（r = 0.154，分母依教材使用完整配對數 N = 2,139），四組變化量 Kruskal–Wallis 為 H = 94.240（ε² = 0.043）。Dunn 事後比較（表 18）也顯示 6 組配對只有 ZDV+Zal 與 ddI 未達顯著（校正後 p = 1，ns），整體結論方向與 W06、W07 一致。</p><p>有兩個解讀提醒：第一，表 2 與表 3 的 Z 值是依教材由雙尾 p 值反推，它的正負號不代表實際差異方向，要回去看各組中位數或差值；第二，前後差值的右側尾巴比較長（不完全對稱），因此 Wilcoxon 符號秩結果適合當作補充參考，不能單獨當成中位數改變的精確檢定。</p></div>
+<p class="source">原始成果：<a href="https://github.com/williamchiu88/work1/tree/main/results/W08">R 腳本、圖表與 CSV</a> · <a href="https://williamchiu88.github.io/work1/results/W08/table1.html" target="_blank" rel="noopener">表1 兩類摘要</a> · <a href="https://williamchiu88.github.io/work1/results/W08/table4.html" target="_blank" rel="noopener">表4 四組摘要</a> · <a href="https://drjackchang.github.io/advstat/week08.html">W08 教材</a></p>
+</section><section class="section" id="regression"><h2>六、回歸分析與研究終點｜W09–W10</h2>
+<h3>W09｜線性與階層回歸：哪些因素與追蹤 CD4 有關？</h3>
+<p><strong>為什麼要做？</strong>W05 的相關分析只回答「基線 CD4 和追蹤 CD4 會不會一起高或一起低」；想進一步知道「差 100 單位大概會差多少」，以及同時放進年齡、體重和治療類型（<code>treat</code>）後各自還有沒有獨立關聯，就必須做<b>線性回歸</b>。我照老師 W09 教材先做<b>簡單線性回歸</b>（只看基線 CD4），再依序加入背景變項（年齡、體重）、基線 CD4 與治療類型進行<b>多元與階層回歸</b>，並用 VIF 和四格殘差圖檢查模型。這裡的「其他療法」是三種非單藥方案的合併組。</p>
+<details class="editor-code"><summary>W09｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt、car、lm.beta 和 Factor 轉換已在 W01 做完，這裡直接做回歸分析
+# 畫圖1：基線 CD4 與追蹤 CD4 的散點圖加上紅色回歸線
+figure1 &lt;- ggplot(hiv, aes(x = cd40, y = cd420)) +
+  geom_point(alpha = 0.4, color = &quot;#85B7EB&quot;, size = 2) +
+  geom_smooth(method = &quot;lm&quot;, se = TRUE,
+              color = &quot;#D85A30&quot;, linewidth = 1) +
+  labs(
+    title   = &quot;圖1. 基線 CD4對追蹤 CD4的預測關係&quot;,
+    x       = &quot;基線 CD4（cells/mm&#179;）&quot;,
+    y       = &quot;第20 &#177; 5週 CD4（cells/mm&#179;）&quot;,
+    caption = &quot;註. 紅線 = 回歸線（含 95% CI）。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 建立只放「基線 CD4」的簡單線性回歸模型（model1）
+model1 &lt;- lm(cd420 ~ cd40, data = hiv)
+sum1   &lt;- summary(model1)
+
+# 整理簡單線性回歸的係數、標準化係數（β*）、t 值與 p 值成表1
+coef1 &lt;- as.data.frame(sum1$coefficients)
+coef1 &lt;- tibble::rownames_to_column(coef1, &quot;變項&quot;)
+
+beta_std &lt;- lm.beta(model1)$standardized.coefficients
+
+table1_data &lt;- data.frame(
+  變項   = c(&quot;截距&quot;, &quot;基線 CD4（cd40）&quot;),
+  B      = round(coef1$Estimate, 3),
+  SE_B   = round(coef1$`Std. Error`, 3),
+  beta   = c(NA, round(beta_std[&quot;cd40&quot;], 3)),
+  t      = round(coef1$`t value`, 3),
+  p      = ifelse(coef1$`Pr(&gt;|t|)` &lt; .001, &quot;&lt; .001&quot;,
+                  round(coef1$`Pr(&gt;|t|)`, 3))
+)
+
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. 簡單線性回歸：基線 CD4預測追蹤 CD4&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. B = 非標準化係數；SE_B = 標準誤；&quot;,
+      &quot;β = 標準化係數；N = 2,139。&quot;,
+      sprintf(&quot;R&#178; = %.3f，F(%d, %d) = %.2f，p %s。&quot;,
+              sum1$r.squared, sum1$fstatistic[2], sum1$fstatistic[3], sum1$fstatistic[1],
+              format.pval(pf(sum1$fstatistic[1], sum1$fstatistic[2], sum1$fstatistic[3], lower.tail = FALSE), eps = .001))
+    )
+  ) |&gt;
+  cols_label(
+    變項 = &quot;變項&quot;, B = &quot;B&quot;, SE_B = &quot;SE&quot;,
+    beta = &quot;β*&quot;, t = &quot;t&quot;, p = &quot;p&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(B, SE_B, beta, t, p)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 變項) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  sub_missing(missing_text = &quot;&quot;) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 建立同時放進基線 CD4、年齡、體重與治療類型的多元線性回歸（model2）
+model2 &lt;- lm(cd420 ~ cd40 + age + wtkg + treat, data = hiv)
+sum2 &lt;- summary(model2)
+
+# 整理多元線性回歸係數成表2，看看扣除其他條件後誰還顯著
+coef2     &lt;- as.data.frame(sum2$coefficients)
+coef2     &lt;- tibble::rownames_to_column(coef2, &quot;變項&quot;)
+beta_std2 &lt;- lm.beta(model2)$standardized.coefficients
+
+var_names &lt;- c(&quot;截距&quot;, &quot;基線 CD4&quot;, &quot;年齡&quot;,
+               &quot;體重&quot;, &quot;治療類型（其他療法相對僅 ZDV）&quot;)
+beta_vals &lt;- c(NA,
+               round(beta_std2[&quot;cd40&quot;], 3),
+               round(beta_std2[&quot;age&quot;], 3),
+               round(beta_std2[&quot;wtkg&quot;], 3),
+               round(beta_std2[&quot;treat其他療法&quot;], 3))
+
+table2_data &lt;- data.frame(
+  變項  = var_names,
+  B     = round(coef2$Estimate, 3),
+  SE_B  = round(coef2$`Std. Error`, 3),
+  beta  = beta_vals,
+  t     = round(coef2$`t value`, 3),
+  p     = ifelse(coef2$`Pr(&gt;|t|)` &lt; .001, &quot;&lt; .001&quot;,
+                 round(coef2$`Pr(&gt;|t|)`, 3))
+)
+
+table2 &lt;- table2_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表2. 多元線性回歸：追蹤 CD4的預測因子&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. B = 非標準化係數；SE = 標準誤；β* = 標準化係數。N = 2,139。&quot;,
+      sprintf(&quot;R&#178; = %.3f，Adjusted R&#178; = %.3f，&quot;,
+              sum2$r.squared, sum2$adj.r.squared),
+      sprintf(&quot;F(%d, %d) = %.2f，p %s。&quot;,
+              sum2$fstatistic[2], sum2$fstatistic[3], sum2$fstatistic[1],
+              format.pval(pf(sum2$fstatistic[1], sum2$fstatistic[2], sum2$fstatistic[3], lower.tail = FALSE), eps = .001))
+    )
+  ) |&gt;
+  cols_label(
+    變項 = &quot;變項&quot;, B = &quot;B&quot;, SE_B = &quot;SE&quot;,
+    beta = &quot;β*&quot;, t = &quot;t&quot;, p = &quot;p&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(B, SE_B, beta, t, p)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 變項) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  sub_missing(missing_text = &quot;&quot;) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 比較簡單模型與多元模型的 R&#178;（解釋力）和 F 檢定成表3
+table3_data &lt;- data.frame(
+  模型   = c(&quot;模型1：簡單回歸&quot;, &quot;模型2：多元回歸&quot;),
+  預測變項 = c(&quot;基線 CD4&quot;, &quot;基線 CD4、年齡、體重、治療類型（其他療法相對僅 ZDV）&quot;),
+  R2     = round(c(sum1$r.squared,
+                   sum2$r.squared), 3),
+  Adj_R2 = round(c(sum1$adj.r.squared,
+                   sum2$adj.r.squared), 3),
+  F值    = round(c(sum1$fstatistic[1],
+                   sum2$fstatistic[1]), 2),
+  df     = c(paste(sum1$fstatistic[2:3], collapse = &quot;, &quot;),
+             paste(sum2$fstatistic[2:3], collapse = &quot;, &quot;))
+)
+
+table3 &lt;- table3_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表3. 回歸模型比較&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. R&#178; = 解釋變異量；Adj R&#178; = 調整後解釋變異量。&quot;
+  ) |&gt;
+  cols_label(
+    模型 = &quot;模型&quot;, 預測變項 = &quot;預測變項&quot;,
+    R2 = &quot;R&#178;&quot;, Adj_R2 = &quot;Adj. R&#178;&quot;,
+    F值 = &quot;F&quot;, df = &quot;df&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(R2, Adj_R2, F值, df)) |&gt;
+  cols_align(align = &quot;left&quot;,
+             columns = c(模型, 預測變項)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 用 VIF 檢查四個預測變項有沒有彼此高度重疊（共線性問題）
+vif_vals &lt;- vif(model2)
+
+table4_data &lt;- data.frame(
+  變項  = c(&quot;基線 CD4&quot;, &quot;年齡&quot;, &quot;體重&quot;, &quot;治療類型（其他療法相對僅 ZDV）&quot;),
+  VIF   = round(vif_vals, 3),
+  判斷  = case_when(
+    vif_vals &gt; 10 ~ &quot;嚴重共線性&quot;,
+    vif_vals &gt; 5  ~ &quot;需注意&quot;,
+    TRUE          ~ &quot;可接受&quot;
+  )
+)
+
+table4 &lt;- table4_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表4. 多元共線性診斷（VIF）&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. VIF &lt; 5 = 可接受；VIF 5–10 = 需注意；VIF &gt; 10 = 嚴重共線性問題。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = c(VIF)) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = c(變項, 判斷)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 畫四格殘差診斷圖，檢查誤差（實際值減預測值）有沒有異常
+dir.create(&quot;results/W09&quot;, recursive = TRUE, showWarnings = FALSE)
+png(&quot;results/W09/figure2.png&quot;, width = 7, height = 4.5, units = &quot;in&quot;, res = 300)
+par(mfrow = c(2, 2))
+plot(model2, which = 1:4,
+     cex.main = 0.9,
+     col      = &quot;#85B7EB&quot;,
+     pch      = 16)
+par(mfrow = c(1, 1))
+invisible(dev.off())
+
+# 依序建立三個區塊（背景 → 加入基線 CD4 → 加入治療類型）
+block1 &lt;- lm(cd420 ~ age + wtkg, data = hiv)
+block2 &lt;- lm(cd420 ~ age + wtkg + cd40, data = hiv)
+block3 &lt;- lm(cd420 ~ age + wtkg + cd40 + treat, data = hiv)
+
+sum_b1 &lt;- summary(block1)
+sum_b2 &lt;- summary(block2)
+sum_b3 &lt;- summary(block3)
+
+# 用 anova() 檢查每多加一層變項，解釋力增加得顯不顯著
+f_change &lt;- anova(block1, block2, block3)
+
+# 整理每一層的 R&#178;、增加量 ΔR&#178; 與 F change 成表5
+delta_r2_b2 &lt;- sum_b2$r.squared - sum_b1$r.squared
+delta_r2_b3 &lt;- sum_b3$r.squared - sum_b2$r.squared
+
+table5_data &lt;- data.frame(
+  Block     = c(&quot;Block 1：基線背景&quot;,
+                &quot;Block 2：基線免疫&quot;,
+                &quot;Block 3：治療類型&quot;),
+  變項      = c(&quot;年齡、體重&quot;,
+                &quot;基線 CD4&quot;,
+                &quot;治療類型&quot;),
+  R2        = round(c(sum_b1$r.squared,
+                       sum_b2$r.squared,
+                       sum_b3$r.squared), 3),
+  Adj_R2    = round(c(sum_b1$adj.r.squared,
+                       sum_b2$adj.r.squared,
+                       sum_b3$adj.r.squared), 3),
+  Delta_R2  = c(NA,
+                round(delta_r2_b2, 3),
+                round(delta_r2_b3, 3)),
+  F_change  = c(NA,
+                round(f_change$F[2], 3),
+                round(f_change$F[3], 3)),
+  p_change  = c(NA,
+                ifelse(f_change$`Pr(&gt;F)`[2] &lt; .001,
+                       &quot;&lt; .001&quot;,
+                       round(f_change$`Pr(&gt;F)`[2], 3)),
+                ifelse(f_change$`Pr(&gt;F)`[3] &lt; .001,
+                       &quot;&lt; .001&quot;,
+                       round(f_change$`Pr(&gt;F)`[3], 3)))
+)
+
+table5 &lt;- table5_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表5. 階層回歸 ΔR&#178; 摘要表：追蹤 CD4的預測因子&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. R&#178; = 解釋變異量；Adj. R&#178; = 調整後解釋變異量；&quot;,
+      &quot;ΔR&#178; = R&#178; 增量；F change = ΔR&#178; 的 F 檢定。N = 2,139。&quot;
+    )
+  ) |&gt;
+  cols_label(
+    Block    = &quot;Block&quot;,
+    變項     = &quot;納入變項&quot;,
+    R2       = &quot;R&#178;&quot;,
+    Adj_R2   = &quot;Adj. R&#178;&quot;,
+    Delta_R2 = &quot;ΔR&#178;&quot;,
+    F_change = &quot;F change&quot;,
+    p_change = &quot;p&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(R2, Adj_R2, Delta_R2,
+                         F_change, p_change)) |&gt;
+  cols_align(align = &quot;left&quot;,
+             columns = c(Block, 變項)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  sub_missing(missing_text = &quot;&quot;) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 整理三個區塊裡各變項的標準化係數（β*）變化成表6
+b1_beta &lt;- lm.beta(block1)$standardized.coefficients
+b2_beta &lt;- lm.beta(block2)$standardized.coefficients
+b3_beta &lt;- lm.beta(block3)$standardized.coefficients
+
+get_p &lt;- function(model_sum, varname) {
+  if (varname %in% rownames(model_sum$coefficients)) {
+    p &lt;- model_sum$coefficients[varname, &quot;Pr(&gt;|t|)&quot;]
+    ifelse(p &lt; .001, &quot;&lt; .001&quot;, round(p, 3))
+  } else { NA }
+}
+
+get_beta &lt;- function(beta_vec, varname) {
+  if (varname %in% names(beta_vec)) {
+    round(beta_vec[varname], 3)
+  } else { NA }
+}
+
+vars &lt;- c(&quot;age&quot;, &quot;wtkg&quot;, &quot;cd40&quot;, &quot;treat其他療法&quot;)
+var_labels &lt;- c(&quot;基線年齡&quot;, &quot;基線體重&quot;, &quot;基線 CD4&quot;, &quot;其他療法（相對僅 ZDV）&quot;)
+
+table6_data &lt;- data.frame(
+  變項     = var_labels,
+  B1_beta  = sapply(vars, get_beta, beta_vec = b1_beta),
+  B1_p     = sapply(vars, get_p, model_sum = sum_b1),
+  B2_beta  = sapply(vars, get_beta, beta_vec = b2_beta),
+  B2_p     = sapply(vars, get_p, model_sum = sum_b2),
+  B3_beta  = sapply(vars, get_beta, beta_vec = b3_beta),
+  B3_p     = sapply(vars, get_p, model_sum = sum_b3)
+)
+
+table6 &lt;- table6_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表6. 階層回歸各 Block 標準化係數（β*）比較&quot;
+  ) |&gt;
+  tab_spanner(label = &quot;Block 1&quot;, columns = c(B1_beta, B1_p)) |&gt;
+  tab_spanner(label = &quot;Block 2&quot;, columns = c(B2_beta, B2_p)) |&gt;
+  tab_spanner(label = &quot;Block 3&quot;, columns = c(B3_beta, B3_p)) |&gt;
+  cols_label(
+    變項    = &quot;預測變項&quot;,
+    B1_beta = &quot;β*&quot;, B1_p = &quot;p&quot;,
+    B2_beta = &quot;β*&quot;, B2_p = &quot;p&quot;,
+    B3_beta = &quot;β*&quot;, B3_p = &quot;p&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. β* = 標準化回歸係數。&quot;,
+      &quot;空格表示該變項尚未納入該 Block。N = 2,139。&quot;
+    )
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(B1_beta, B1_p,
+                         B2_beta, B2_p,
+                         B3_beta, B3_p)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 變項) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_spanners()
+  ) |&gt;
+  sub_missing(missing_text = &quot;&quot;) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 把做好的圖表印出來看（圖1 散點圖已在 W03 圖 5 呈現，精簡版重點放在檢定表與診斷圖）
+print(table1)
+print(table2)
+print(table3)
+print(table4)
+print(table5)
+print(table6)</code></pre></details>
+<div class="tablewrap"><p class="small"><b>表 19　簡單線性回歸：基線 CD4 預測追蹤 CD4</b>（<a href="https://williamchiu88.github.io/work1/results/W09/table1.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W09/table1.html" title="表 19　簡單線性回歸：基線 CD4 預測追蹤 CD4" width="100%" height="210" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 20　多元線性回歸：追蹤 CD4 的預測因子</b>（<a href="https://williamchiu88.github.io/work1/results/W09/table2.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W09/table2.html" title="表 20　多元線性回歸：追蹤 CD4 的預測因子" width="100%" height="295" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 21　多元共線性診斷（VIF）</b>（<a href="https://williamchiu88.github.io/work1/results/W09/table4.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W09/table4.html" title="表 21　多元共線性診斷（VIF）" width="100%" height="250" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<figure><img src="https://williamchiu88.github.io/work1/results/W09/figure2.png" alt="圖2｜多元模型診斷" loading="lazy"><figcaption>圖 13　多元線性回歸四格殘差診斷圖（右上 Q–Q 圖可見右尾偏離，左上圖可見預測值越大誤差越散開；簡單散點趨勢圖已在 W03 圖 5 呈現，這裡不重複放）。</figcaption></figure>
+<div class="tablewrap"><p class="small"><b>表 22　階層回歸 R²、ΔR² 與 F change 摘要</b>（<a href="https://williamchiu88.github.io/work1/results/W09/table5.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W09/table5.html" title="表 22　階層回歸 R²、ΔR² 與 F change 摘要" width="100%" height="235" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 23　階層回歸各 Block 標準化係數（β*）比較</b>（<a href="https://williamchiu88.github.io/work1/results/W09/table6.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W09/table6.html" title="表 23　階層回歸各 Block 標準化係數（β*）比較" width="100%" height="295" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="note"><p><b>結果與解釋：</b>簡單回歸顯示基線 CD4 每相差 100 cells/mm³，模型估計的追蹤 CD4 平均相差約 71.2（R² = 0.341）。同時放進四個變項後（表 20、表 22），可以更清楚回答「R² 代表什麼」——它就是模型能解釋追蹤 CD4 變化的比例：第一層只放年齡與體重時，R² 只有 0.3%（0.003）；第二層加入基線 CD4 後跳到 34.1%（ΔR² = 0.338，F change = 1133.107，p &lt; .001）；第三層再加入治療類型後升到 36.3%（ΔR² = 0.022，F change = 73.218，p &lt; .001）。</p><p>加入其他變項後發現，年齡（p = .205）與體重（p = .620）未達顯著；原本的基線 CD4 是關聯最強的因素（β* = 0.584），而在年齡、體重與起點相近時，其他療法組的追蹤 CD4 平均仍比僅 ZDV 組高約 49.504 cells/mm³（p &lt; .001）。四個變項的 VIF 都在 1.002–1.021 之間（無嚴重共線性）。不過之所以還要檢查殘差，就是為了看誤差（實際值減預測值）有沒有異常：圖 13 顯示右尾偏離常態且高值處誤差變大，因此常規 p 值與 F change 應以<b>探索性結果</b>解讀，而不是因果證明。</p></div>
+<p class="source">原始成果：<a href="https://github.com/williamchiu88/work1/tree/main/results/W09">R 腳本、圖表與 CSV</a> · <a href="https://williamchiu88.github.io/work1/results/W09/table3.html" target="_blank" rel="noopener">模型比較表（原表）</a> · <a href="https://drjackchang.github.io/advstat/week09.html">W09 教材</a></p>
+
+<h3>W10｜二元羅吉斯回歸：哪些因素與研究終點事件有關？</h3>
+<p><strong>為什麼要做？</strong>前面的 W09 預測的是數值（CD4 細胞數），但這週的 <code>label</code>（研究終點事件指標，對應 UCI 的 <code>cid</code>）只有兩種結果：0＝追蹤期間未觀察到事件，1＝發生複合研究終點（CD4 下降至少 50%、病情進展到 AIDS 或死亡任一情況）。如果硬用一般線性回歸，可能會算出小於 0% 或大於 100% 的不合理預測值，因此要改用<b>二元羅吉斯回歸</b>。我明確由中文標籤轉為 0／1 的 <code>event01</code>，同時放入基線 CD4、年齡、體重與治療類型（<code>treat</code>）。</p>
+<details class="editor-code"><summary>W10｜核心分析 R 程式碼</summary><button type="button" class="copy-r">複製 R 程式</button><pre><code># 這週用到的 tidyverse、gt、pROC、ResourceSelection 和 Factor 轉換已在 W01 做完，這裡直接做羅吉斯回歸
+# 明確把中文標籤轉成 0/1 的 event01，再畫兩類治療的事件發生比例長條圖
+hiv$event01 &lt;- as.integer(hiv$label == &quot;發生研究終點事件&quot;)
+# 確認 event01 只有 0 和 1 且沒有缺失值
+table(hiv$event01, useNA = "ifany")
+
+figure1 &lt;- hiv |&gt;
+  group_by(treat) |&gt;
+  summarise(
+    event_pct = mean(event01) * 100,
+    n = n(),
+    .groups = &quot;drop&quot;
+  ) |&gt;
+  ggplot(aes(x = treat, y = event_pct, fill = treat)) +
+  geom_col(alpha = 0.8, width = 0.6) +
+  geom_text(aes(label = paste0(round(event_pct, 1), &quot;%&quot;)),
+            vjust = -0.5, size = 3.5) +
+  scale_fill_manual(
+    values = c(&quot;僅ZDV&quot; = &quot;#F5C4B3&quot;, &quot;其他療法&quot; = &quot;#85B7EB&quot;)
+  ) +
+  scale_y_continuous(limits = c(0, 40)) +
+  labs(
+    title   = &quot;圖1. 兩類治療的複合研究終點觀察比例&quot;,
+    x       = &quot;治療類型&quot;,
+    y       = &quot;複合研究終點觀察比例（%）&quot;,
+    caption = &quot;註. 分母為該治療類型的受試者。N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title      = element_text(face = &quot;bold&quot;, size = 12),
+    legend.position = &quot;none&quot;,
+    plot.caption    = element_text(hjust = 0, size = 9,
+                                   color = &quot;gray40&quot;)
+  )
+
+# 整理全體未觀察到事件與發生研究終點事件的人數與百分比成表1
+table1_data &lt;- hiv |&gt;
+  count(event01) |&gt;
+  mutate(
+    狀態    = c(&quot;未觀察到事件&quot;, &quot;發生研究終點事件&quot;),
+    百分比  = round(n / sum(n) * 100, 1)
+  ) |&gt;
+  select(狀態, n, 百分比)
+
+table1 &lt;- table1_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表1. 複合研究終點發生分布&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. N = 2,139。event01 = 1 表示觀察到 ACTG 175 複合研究終點。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = c(n, 百分比)) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 狀態) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 結果只有 0/1 兩種，改用二元羅吉斯回歸（glm binomial logit）
+logit_model &lt;- glm(event01 ~ cd40 + age + wtkg + treat,
+                   data = hiv, family = binomial(link = &quot;logit&quot;))
+logit_sum &lt;- summary(logit_model)
+# 模型是否收斂可在上方 summary 結果中查看 Iterations
+
+# 把回歸係數取指數 e^B 轉成勝算比（OR）與 95% 信賴區間排成表2
+coef_df  &lt;- as.data.frame(logit_sum$coefficients)
+coef_df  &lt;- tibble::rownames_to_column(coef_df, &quot;變項&quot;)
+ci_vals  &lt;- confint(logit_model)
+
+var_labels &lt;- c(&quot;截距&quot;, &quot;基線 CD4&quot;, &quot;基線年齡&quot;,
+                &quot;基線體重&quot;, &quot;其他療法（相對僅 ZDV）&quot;)
+
+table2_data &lt;- data.frame(
+  變項   = var_labels,
+  B      = round(coef_df$Estimate, 3),
+  SE     = signif(coef_df$`Std. Error`, 3),
+  OR     = round(exp(coef_df$Estimate), 3),
+  CI_L   = round(exp(ci_vals[, 1]), 3),
+  CI_U   = round(exp(ci_vals[, 2]), 3),
+  p      = ifelse(coef_df$`Pr(&gt;|z|)` &lt; .001,
+                  &quot;&lt; .001&quot;,
+                  round(coef_df$`Pr(&gt;|z|)`, 3))
+) |&gt;
+  mutate(
+    `95% CI` = paste0(&quot;[&quot;, CI_L, &quot;, &quot;, CI_U, &quot;]&quot;)
+  ) |&gt;
+  select(變項, B, SE, OR, `95% CI`, p)
+
+table2 &lt;- table2_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表2. 羅吉斯回歸結果：複合研究終點預測因子&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. B = 非標準化 logit 係數；SE = 標準誤；&quot;,
+      &quot;OR = 勝算比（= e^B）；CI = OR 的 95% 信賴區間。&quot;,
+      &quot;N = 2,139。CI 為剖面概似區間，p 為 Wald 檢定。&quot;
+    )
+  ) |&gt;
+  cols_align(align = &quot;center&quot;,
+             columns = c(B, SE, OR, `95% CI`, p)) |&gt;
+  cols_align(align = &quot;left&quot;, columns = 變項) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 計算模型適配度指標：AIC、Nagelkerke 類 R&#178; 與 Hosmer-Lemeshow 檢定
+# Nagelkerke R&#178;
+null_model  &lt;- glm(event01 ~ 1,
+                   data   = hiv,
+                   family = binomial)
+nagel_r2    &lt;- 1 - exp((logit_model$deviance -
+                         null_model$deviance) / nrow(hiv))
+nagel_r2_max &lt;- 1 - exp(-null_model$deviance / nrow(hiv))
+nagel_r2_n  &lt;- nagel_r2 / nagel_r2_max
+
+# Hosmer-Lemeshow
+hl_test &lt;- hoslem.test(hiv$event01,
+                        fitted(logit_model), g = 10)
+
+table3_data &lt;- data.frame(
+  指標  = c(&quot;AIC&quot;, &quot;Nagelkerke R&#178;&quot;,
+            &quot;Hosmer-Lemeshow χ&#178;&quot;, &quot;Hosmer-Lemeshow p&quot;),
+  數值  = c(round(AIC(logit_model), 2),
+             round(nagel_r2_n, 3),
+             round(hl_test$statistic, 3),
+             round(hl_test$p.value, 3)),
+  說明  = c(&quot;越小越好，用於模型比較&quot;,
+             &quot;類 R&#178;，模型解釋力（0–1）&quot;,
+             &quot;適配度檢定統計量&quot;,
+             &quot;p &gt; .05 表示未拒絕校準的虛無假設&quot;)
+)
+
+table3 &lt;- table3_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表3. 羅吉斯回歸模型適配度指標&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = &quot;註. N = 2,139。&quot;
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = 數值) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = c(指標, 說明)) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 畫 ROC 曲線評估區分事件的能力（legacy.axes = TRUE 對應 1 − 特異度）
+roc_obj &lt;- roc(hiv$event01,
+               fitted(logit_model),
+               levels = c(0, 1), direction = &quot;&lt;&quot;, quiet = TRUE)
+
+auc_val &lt;- auc(roc_obj)
+
+figure2 &lt;- ggroc(roc_obj, legacy.axes = TRUE, color = &quot;#185FA5&quot;, linewidth = 1) +
+  geom_abline(slope = 1, intercept = 0,
+              linetype = &quot;dashed&quot;,
+              color = &quot;gray60&quot;) +
+  annotate(&quot;text&quot;, x = 0.35, y = 0.15,
+           label = paste0(&quot;AUC = &quot;,
+                          round(auc_val, 3)),
+           size = 4.5, color = &quot;#185FA5&quot;,
+           fontface = &quot;bold&quot;) +
+  labs(
+    title   = &quot;圖2. ROC 曲線：複合研究終點模型&quot;,
+    x       = &quot;1 − 特異度（False Positive Rate）&quot;,
+    y       = &quot;敏感度（True Positive Rate）&quot;,
+    caption = &quot;註. 虛線 = 隨機猜測基準線（AUC = 0.50）。本樣本內評估，N = 2,139。&quot;
+  ) +
+  theme_minimal(base_size = 12, base_family = &quot;Microsoft JhengHei&quot;) +
+  theme(
+    plot.title   = element_text(face = &quot;bold&quot;, size = 12),
+    plot.caption = element_text(hjust = 0, size = 9,
+                                color = &quot;gray40&quot;)
+  )
+
+# 算出 AUC 和 DeLong 95% 信賴區間，整理判別能力摘要成表4
+ci_auc &lt;- ci.auc(roc_obj)
+
+table4_data &lt;- data.frame(
+  指標  = c(&quot;AUC&quot;, &quot;95% CI 下界&quot;, &quot;95% CI 上界&quot;, &quot;判別能力&quot;),
+  數值  = c(round(auc_val, 3),
+             round(ci_auc[1], 3),
+             round(ci_auc[3], 3),
+             case_when(
+               auc_val &gt;= .90 ~ &quot;優秀&quot;,
+               auc_val &gt;= .80 ~ &quot;良好&quot;,
+               auc_val &gt;= .70 ~ &quot;尚可&quot;,
+               TRUE           ~ &quot;不佳&quot;
+             ))
+)
+
+table4 &lt;- table4_data |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;表4. ROC 曲線分析摘要&quot;
+  ) |&gt;
+  tab_source_note(
+    source_note = paste0(
+      &quot;註. AUC = Area Under Curve；&quot;,
+      &quot;CI = 95% 信賴區間（DeLong method）。&quot;,
+      &quot;AUC ≥ .80 為良好判別能力。N = 2,139。&quot;
+    )
+  ) |&gt;
+  cols_align(align = &quot;center&quot;, columns = 數值) |&gt;
+  cols_align(align = &quot;left&quot;,   columns = 指標) |&gt;
+  tab_style(
+    style     = cell_text(weight = &quot;bold&quot;),
+    locations = cells_column_labels()
+  ) |&gt;
+  tab_options(
+    table.border.top.style            = &quot;hidden&quot;,
+    heading.border.bottom.style       = &quot;solid&quot;,
+    column_labels.border.top.style    = &quot;solid&quot;,
+    column_labels.border.bottom.style = &quot;solid&quot;,
+    table.border.bottom.style         = &quot;solid&quot;,
+    table.font.size                   = px(13),
+    heading.title.font.size           = px(14),
+    heading.align                     = &quot;left&quot;
+  )
+
+# 把做好的圖表印出來看
+print(figure1)
+print(table1)
+print(table2)
+print(table3)
+print(figure2)
+print(table4)</code></pre></details>
+<div class="figs"><figure><img src="https://williamchiu88.github.io/work1/results/W10/figure1.png" alt="圖1｜各治療類型觀察到事件的比例" loading="lazy"><figcaption>圖 14　兩類治療觀察到研究終點事件的比例：僅 ZDV 為 34.0%，其他療法為 21.2%。</figcaption></figure><figure><img src="https://williamchiu88.github.io/work1/results/W10/figure2.png" alt="圖2｜ROC 曲線" loading="lazy"><figcaption>圖 15　ROC 曲線（橫軸 1 − 特異度、縱軸敏感度；虛線為隨機基準 AUC = 0.50；樣本內 AUC = 0.662）。</figcaption></figure></div>
+<div class="tablewrap"><p class="small"><b>表 24　複合研究終點發生分布</b>（<a href="https://williamchiu88.github.io/work1/results/W10/table1.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W10/table1.html" title="表 24　複合研究終點發生分布" width="100%" height="200" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 25　二元羅吉斯回歸：勝算比（OR）與 95% 信賴區間</b>（<a href="https://williamchiu88.github.io/work1/results/W10/table2.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W10/table2.html" title="表 25　二元羅吉斯回歸：勝算比（OR）與 95% 信賴區間" width="100%" height="295" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 26　羅吉斯回歸模型適配度指標</b>（<a href="https://williamchiu88.github.io/work1/results/W10/table3.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W10/table3.html" title="表 26　羅吉斯回歸模型適配度指標" width="100%" height="260" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="tablewrap"><p class="small"><b>表 27　ROC 與 AUC 判別能力摘要</b>（<a href="https://williamchiu88.github.io/work1/results/W10/table4.html" target="_blank" rel="noopener">開啟原表</a>）</p><iframe src="https://williamchiu88.github.io/work1/results/W10/table4.html" title="表 27　ROC 與 AUC 判別能力摘要" width="100%" height="260" style="border:1px solid var(--line);border-radius:6px;background:#fff;" loading="lazy"></iframe></div>
+<div class="note"><p><b>結果與解釋：</b>2,139 位受試者中共有 521 人（24.4%）觀察到研究終點事件（僅 ZDV 組 34.0%、其他療法組 21.2%）。表 25 的 <b>OR（勝算比）</b>比較的是「發生事件的勝算（發生 ÷ 沒發生）」倍數，<b>不是</b>直接等於機率變化：OR = 1 代表沒差、大於 1 代表勝算較高、小於 1 代表勝算較低。同時考量四個條件後，基線 CD4 越高（OR = 0.996，p &lt; .001）、年齡越低（OR = 1.017，p = .004）者，事件勝算較低；其他療法相對僅 ZDV 的 OR = 0.496（95% CI [0.397, 0.620]，p &lt; .001），代表觀察到事件的勝算約為僅 ZDV 組的一半；體重未達顯著（OR = 1.002，p = .663）。</p><p>ROC 曲線與 AUC 用來判斷模型把「有發生事件」和「沒發生事件」分開的能力（0.50 像亂猜，越接近 1 越準）。這組樣本內 AUC = 0.662（95% CI [0.635, 0.689]），未達教材 0.70 的尚可門檻；Nagelkerke 類 R² = 0.086（解釋力偏低），Hosmer–Lemeshow 分組檢查 p = 0.193（這次未發現明顯的預測偏差，但不代表模型很準）。因此這個模型看得出哪些條件與事件有關聯，但還不足以精準預測個人結果。</p></div>
+<p class="source">原始成果：<a href="https://github.com/williamchiu88/work1/tree/main/results/W10">R 腳本、圖表與 CSV</a> · <a href="https://drjackchang.github.io/advstat/week10.html">W10 教材</a></p>
+
+<h3>整體研究發現與研究限制</h3>
+<div class="note"><p><b>整體研究發現（串聯 W01～W10）：</b>這份 ACTG 175 試驗資料的 2,139 位受試者沒有缺失值，四種治療組一開始的人數與基線 CD4 都很接近，提供了穩定的比較起點（W01–W04）。追蹤到第 20 ± 5 週後，雖然全體平均只微幅上升、效果量不大，但拆開組別後可以看到明顯差別：合併療法 ZDV+ddI 平均上升最多，單用 ZDV 則是唯一平均下降的組別，這項排序在改用不受極端值影響的無母數檢定複驗後依然一致（W06–W08）。進一步同時控制背景與免疫起點後發現，決定追蹤 CD4 高低最關鍵的仍是原本的基線 CD4，但在條件相近下治療類型仍維持顯著關聯；而在研究終點事件上，起點 CD4 較高、年齡較輕以及使用其他療法的受試者，觀察到事件的勝算都較低（W05、W09–W10）。</p><p><b>主要研究限制：</b>這是一份歷史臨床試驗資料的探索性分析，因此所有回歸與相關結果都只說明統計關聯，不能直接解讀成因果或作為現今治療決策依據。模型方面，W09 的殘差出現右尾偏離與各組分散程度不同，限制了常規推論的精確性；W10 的判別能力有限（樣本內 AUC = 0.662）、沒有外部驗證，也未把每個人的追蹤時間長短算進去（有些人追蹤結束時還沒發生事件），也未另檢查連續變項與結果對數勝算是否為直線趨勢。此外，W06、W09 與 W10 的「其他療法」是三種非單藥方案的合併組，不能將其結果直接套用到個別方案；<code>offtrt</code>（停止指定治療）也與 <code>label</code>（複合研究終點）不同，兩者不可混用。</p></div>
+<p class="source">資料來源：ACTG 175（Kaggle／UCI）｜課程教材：<a href="https://drjackchang.github.io/advstat/">進階應用統計學</a>｜統計圖表皆取自實際 R 分析輸出。</p></section></main></div><script>
+(function(){
+  'use strict';
+  var t = document.getElementById('theme-toggle');
+  if (t) t.addEventListener('click', function(){ document.body.classList.toggle('dark'); });
+  document.querySelectorAll('.copy-r').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var code = btn.parentElement.querySelector('code');
+      if (!code) return;
+      var txt = code.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function(){
+          btn.textContent = '已複製';
+          setTimeout(function(){ btn.textContent = '複製 R 程式'; }, 1500);
+        });
+      }
+    });
+  });
+})();
+</script></body></html>
